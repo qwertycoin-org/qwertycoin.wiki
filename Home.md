@@ -1,1 +1,1 @@
-Welcome to the qwertycoin wiki!
+![qwc-logo](https://cdn.qwertycoin.org/images/press/other/qwc-github.jpg)
