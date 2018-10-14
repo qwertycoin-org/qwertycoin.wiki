@@ -5,7 +5,7 @@ On this page you will find description how to run Qwertycoind with JSON PRC as l
 1. Download latest linux version of Qwertycoin:
 
 ```
-wget https://github.com/qwertycoin-org/qwertycoin/releases/download/v3.0.0/qwertycoin-cli-3.0.0-64bit.tar.gz
+wget https://qwertycoin.org/get/cli/latest/linux
 ```
 
 2. Unpack it to directory _/opt/qwertycoin/_:
@@ -36,7 +36,7 @@ sudo chmod -R 770 /var/log/qwertycoind
 5. Lets check if everything is ok. Try to run daemon with _qwertycoin_ user permission:
 
 ```
-sudo -u qwertycoin /opt/qwertycoin/Qwertycoind --data-dir=/opt/qwertycoin/.qwertycoin --log-file=/var/log/qwertycoind --restricted-rpc --enable-cors=*  --enable-blockchain-indexes --rpc-bind-ip=0.0.0.0 --rpc-bind-port=8197 --fee-address=QWC1L4aAh5i7cbB813RQpsKP6pHXT2ymrbQCwQnQ3DC4QiyuhBUZw8dhAaFp8wH1Do6J9Lmim6ePv1SYFYs97yNV2xvSbTGc7s
+sudo -u qwertycoin /opt/qwertycoin/Qwertycoind --data-dir=/opt/qwertycoin/.Qwertycoin-v4 --log-file=/var/log/qwertycoind --restricted-rpc --enable-cors=*  --enable-blockchain-indexes --rpc-bind-ip=0.0.0.0 --rpc-bind-port=8197 --fee-address=QWC1L4aAh5i7cbB813RQpsKP6pHXT2ymrbQCwQnQ3DC4QiyuhBUZw8dhAaFp8wH1Do6J9Lmim6ePv1SYFYs97yNV2xvSbTGc7s
 ```
 
 Stop it via entering `exit` inside daemon session.
@@ -44,7 +44,7 @@ Stop it via entering `exit` inside daemon session.
 6. You could pre-download blockchain bootstrap to speed-up process:
 
 ```
-cd ./opt/qwertycoin/.qwertycoin
+cd ./opt/qwertycoin/.Qwertycoin-v4
 wget https://blockchain.qwertycoin.org/blockchain_$(date "+%Y-%m-%d")/snapshot_$(date "+%Y-%m-%d").tar.gz
 tar -xvzf snapshot_$(date "+%Y-%m-%d").tar.gz
 rm -f snapshot_$(date "+%Y-%m-%d").tar.gz
@@ -64,7 +64,7 @@ After=syslog.target
 
 [Service]
 User=qwertycoin
-ExecStart=/opt/qwertycoin/Qwertycoind --data-dir=/opt/qwertycoin/.qwertycoin --log-file=/var/log/qwertycoind --restricted-rpc --enable-cors=*  --enable-blockchain-indexes --rpc-bind-ip=0.0.0.0 --rpc-bind-port=8197 --fee-address=QWC1L4aAh5i7cbB813RQpsKP6pHXT2ymrbQCwQnQ3DC4QiyuhBUZw8dhAaFp8wH1Do6J9Lmim6ePv1SYFYs97yNV2xvSbTGc7s
+ExecStart=/opt/qwertycoin/Qwertycoind --data-dir=/opt/qwertycoin/.Qwertycoin-v4 --log-file=/var/log/qwertycoind --restricted-rpc --enable-cors=*  --enable-blockchain-indexes --rpc-bind-ip=0.0.0.0 --rpc-bind-port=8197 --fee-address=QWC1L4aAh5i7cbB813RQpsKP6pHXT2ymrbQCwQnQ3DC4QiyuhBUZw8dhAaFp8wH1Do6J9Lmim6ePv1SYFYs97yNV2xvSbTGc7s
 SuccessExitStatus=143
 
 [Install]
