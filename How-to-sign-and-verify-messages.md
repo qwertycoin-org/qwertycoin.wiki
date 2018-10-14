@@ -35,8 +35,8 @@ If you sign this text yourself you will probably get a different signature than 
 1. Create a new wallet from the example seed above
 2. Navigate to File > Sign message
 Write My Message in the the message field at the top.
-3. Copy the generated "Signature" into the verification field (Verify message) or navigate to File > Verify signed message
+3. Copy the generated "Signature" into the verification field (Verify message) or navigate to File > "Verify signed message"
 Copy the message into the verification "message" field. Paste the Qwertycoin address in the "Address" field
-Your Message will be verified
+Your Message will be verified.
 
 ![](https://cdn.qwertycoin.org/images/other/signverify.PNG)
