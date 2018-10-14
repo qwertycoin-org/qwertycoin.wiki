@@ -10,7 +10,7 @@ The signature will be printed to the screen. You may then provide this signature
 
 `verify_message <"Your message"> <address> <signature>`
 
-## Try it yourself
+### Try it yourself
 
 You may reproduce those steps and make sure you get the same results:
 Create a wallet using the seed
