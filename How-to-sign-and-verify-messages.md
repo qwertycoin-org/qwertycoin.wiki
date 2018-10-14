@@ -4,11 +4,11 @@
 
 You can sign a message using the cli sign_message command like this
 
-`sign_message <"Your message">`
+`sign_message <"Your Message">`
 
 The signature will be printed to the screen. You may then provide this signature to someone else to verify. The command to verify is
 
-`verify_message <"Your message"> <address> <signature>`
+`verify_message <"Your Message"> <address> <signature>`
 
 ### Try it yourself
 
