@@ -29,3 +29,14 @@ This is your signature. Then verify the signature:
 > Valid signature from QWC1LxPvCVibmBUAaJu1hm8xk35UjJqYvTA4AisTSerheZ53Yse3SwAg8U7WkPcDAxZH1QpqDVxBcKvDUmMUuRJuAEZa9HzZm9
 
 If you sign this text yourself you will probably get a different signature than me. This is because the signing is not deterministic. Nevertheless, you should be able to verify my signature without problems.
+
+## Sign & Verify using the GUI Wallet
+
+1. Create a new wallet from the example seed above
+2. Navigate to File > Sign message
+Write My Message in the the message field at the top.
+3. Copy the generated "Signature" into the verification field (Verify message) or navigate to File > Verify signed message
+Copy the message into the verification "message" field. Paste the Qwertycoin address in the "Address" field
+Your Message will be verified
+
+![](https://cdn.qwertycoin.org/images/other/signverify.PNG)
