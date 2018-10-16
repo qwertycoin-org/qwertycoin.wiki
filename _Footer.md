@@ -1,1 +1,0 @@
-![](https://cdn.qwertycoin.org/images/other/qwclogo-200x200.png)
