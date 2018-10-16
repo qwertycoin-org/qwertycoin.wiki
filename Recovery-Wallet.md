@@ -6,7 +6,9 @@ Recovery your Wallet in case of broken Software Updates or accidently deleted wa
 
 coming soon
 
-## Recovery your Wallet using GUI Wallet and private key:
+# Recovery GUI Wallet
+
+## Recovery your GUI Wallet using private key:
 
 1. Open Qwertycoin GUI Software
 2. Go to **Wallet** -> **Import private key**
