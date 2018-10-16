@@ -19,7 +19,7 @@ Mining is essentially the process of using your computer to help verify and secu
 
 If you want to learn about cryptocurrencies, mining is a great place to start!
 
-To view an in-depth guide on how to mine Qwertycoin, you can view this guide
+To view an in-depth guide on how to mine Qwertycoin, you can view [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/Mining#start-mining-qwertycoin)
 ## 3. Socialize!
 
 We have an awesome community and would love for you to join in!
