@@ -16,7 +16,7 @@ Some of the main features of Qwertycoin include:
 * Easy to use
 * Amazing community
 
-* To learn more about us, check out our other various articles, describing:
+### To learn more about us, check out our other various articles, describing:
 
 * Our Background and History
 
