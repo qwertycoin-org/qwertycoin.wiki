@@ -8,9 +8,11 @@ coming soon
 
 ## Recovery your Wallet using GUI Wallet and private key:
 
-1. Open Your wallet
-2. Go to **Wallet** -> **Export private key**
-3. Save your **Private keys** (You need this for recovery your Wallet via GUI Wallet) and the **Spend Secret Key** and the **View Secret Key** (You need this for recovery your Wallet with CLI Wallet).
+1. Open Qwertycoin GUI Software
+2. Go to **Wallet** -> **Import private key**
+3. Insert your **Private keys**
+4. Select folder **Where to save new wallet file**
+5. Click on **OK**
 
 ![](https://cdn.qwertycoin.org/images/other/github/import_privatekey.PNG)
 
