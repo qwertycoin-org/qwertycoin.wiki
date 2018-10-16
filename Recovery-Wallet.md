@@ -27,3 +27,10 @@ coming soon
 
 ![](https://cdn.qwertycoin.org/images/other/github/import_seed.PNG)
 
+## Recovery Paperwallet
+
+1. Go to [paperwallet.qwertycoin.org](https://paperwallet.qwertycoin.org/)
+2. Select the **Restore** tab and **Enter your Passphrase**
+3. Click on **RESTORE WALLET**
+
+Download this page
