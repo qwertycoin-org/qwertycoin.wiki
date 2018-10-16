@@ -6,7 +6,7 @@ Recovery your Wallet in case of broken Software Updates or accidently deleted wa
 
 coming soon
 
-# Recovery GUI Wallet
+
 
 ## Recovery your GUI Wallet using private key:
 
