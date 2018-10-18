@@ -16,7 +16,7 @@ coming soon
 4. Select folder **Where to save new wallet file**
 5. Click on **OK**
 
-![](https://cdn.qwertycoin.org/images/other/github/import_privatekey.PNG)
+![](https://cdn.qwertycoin.org/images/other/github/import_privatekeys.PNG)
 
 ## You can also backup your Wallet with SEED:
 **Note**: Only GUI Seed is valid for GUI Wallet! GUI Wallet Seed and Paperwallet Seeds are different.
