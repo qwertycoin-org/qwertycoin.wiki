@@ -18,7 +18,7 @@ There are currently a few different ways in which you can start mining Qwertycoi
 
 XMR-Stak is a unified miner, which means the same program will be used to mine with both your CPU and your GPU. It will automatically detect your hardware and adjust the settings accordingly.
 
-Please follow this guide to start mining Qwertycoin with XMR-Stak.
+Please follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide#how-to-set-up-xmr-stak) to start mining Qwertycoin with XMR-Stak.
 
 If you're on Linux, check this guide.
 ## 2. [XMRig](https://github.com/xmrig/xmrig)
@@ -34,7 +34,7 @@ Please follow this guide to mine with the cloud.
 Please follow this guide to mine with a SBC/Rasperry Pi.
 ## 5. Mobile Mining
 
-Please note: Using your mobile to mine Qwertycoin is not effective and should only be done for the lulz. It may also cause the phone to overheat and result in premature silicon degradation, shortening the lifespan of your phone.
+**Please note**: Using your mobile to mine Qwertycoin is not effective and should only be done for the lulz. It may also cause the phone to overheat and result in premature silicon degradation, shortening the lifespan of your phone.
 
 Please follow this guide to mine with your mobile phone.
 
