@@ -37,9 +37,17 @@ Please follow this guide to mine with a SBC/Rasperry Pi.
 Please note: Using your mobile to mine Qwertycoin is not effective and should only be done for the lulz. It may also cause the phone to overheat and result in premature silicon degradation, shortening the lifespan of your phone.
 
 Please follow this guide to mine with your mobile phone.
-Pools
+
+## 6. Mine with your Daemon
+
+You can do Solo mining with your Qwertycoind.exe (CLI-Download). 
+1. Open your Qwertycoind.exe
+2. Wait for 100% synchronize
+3. Type `start_mining <address> <threads>` (`start_mining QWC1N7egU2BQQ1dLHQZfjd5JvmGNd4LiT9wX66QL4ZNTNZkNMTxr54C3wrJK81Ho2RjodprfHhGE6ckKLCkLx4hV9FR8YoRxzh 8`
+
+## Pools
 
 You may view a comprehensive list of pools [here](https://explorer.qwertycoin.org/#pools).
 Have Questions or Need Help?
 
-Check out our Discord or subreddit to get in touch.
+Check out our [Discord](https://qwertycoin.org/discord) or [subreddit](https://www.reddit.com/r/QWERTYCOIN/) to get in touch.
