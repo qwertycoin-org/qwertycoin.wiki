@@ -1,3 +1,3 @@
-# XMRig Guide for TurtleCoin
+# XMRig Guide for Qwertycoin
 
 coming soon
