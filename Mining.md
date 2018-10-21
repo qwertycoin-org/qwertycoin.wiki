@@ -25,7 +25,7 @@ If you're on Linux, check [this guide](https://github.com/qwertycoin-org/qwertyc
 
 XMRig is a little bit different to XMR-Stak, you need to download a CPU and GPU miner separately and run two separate instances in your computer. One will use your CPU and the other one will use your GPU.
 
-Please follow this guide to start mining Qwertycoin with XMRig.
+Please follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMRIG-Guide) to start mining Qwertycoin with XMRig.
 ## 3. Cloud Mining
 
 Please follow this guide to mine with the cloud.
