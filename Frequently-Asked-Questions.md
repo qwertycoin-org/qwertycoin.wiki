@@ -35,12 +35,11 @@ A: You're using a incorrect algorithm. If you are using XMR-Stak, you should use
 **Q: I got banned from my mining pool. Why?**
 
 A: If you submit lots of invalid shares, a pool might ban you. Possible reasons for invalid shares can be
-
-*     your hardware getting overworked,
-*     high ping to the pool,
-*     or your difficulty being set too low.
-*     Try lowering any overclocks, choosing a pool closer to you or setting a higher difficulty port.
-*     You should get unbanned after approximately 20 minutes. This is a good time to setup some backup pools!
+* your hardware getting overworked,
+* high ping to the pool,
+* or your difficulty being set too low.
+* Try lowering any overclocks, choosing a pool closer to you or setting a higher difficulty port.
+* You should get unbanned after approximately 20 minutes. This is a good time to setup some backup pools!
 
 **Q: Should I set up multiple pools?**
 
