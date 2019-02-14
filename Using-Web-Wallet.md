@@ -1,5 +1,5 @@
 # Using Web Wallet
-You will have two options for using the web wallet. You can create a new wallet or you can import an existing one.
+You will have two options for using the Qwertycoin web wallet. You can create a new wallet or you can import an existing one.
 
 ## Option 1: Creating a new Qwertycoin wallet
 ### 1. Generate wallet
