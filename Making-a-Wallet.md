@@ -30,4 +30,6 @@ under development
 
 ## Web Wallet
 
-Web Wallet is under development
+Using a web wallet is a quick and easy way to store, send and receive Qwertycoin with out having to run a full node.
+
+If you would like to setup a web wallet, you can follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/Using-Web-Wallet).
