@@ -1,5 +1,5 @@
 # Using CLI Wallet
-CLI Wallet is a desktop platform software programmed to run on Windows, Mac and Linux operating system under Command Line Interface.
+CLI Wallet is a desktop platform software programmed to run on Windows, Mac or Linux operating system using Command Line Interface.
 
 ## Download source code
 You can find the binary distributions [here](https://github.com/qwertycoin-org/qwertycoin/releases/latest).
