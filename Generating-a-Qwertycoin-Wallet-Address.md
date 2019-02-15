@@ -1,6 +1,6 @@
 # Generating a Qwertycoin Wallet Address
 
-Users must generate a wallet address in order to use QWC blockchain using various types of QWC wallets(software). There are multiple different types of wallets you can choose to use for Qwertycoin, paper wallet, CLI wallet, GUI wallet, Web wallet and Smartphone Wallet(under development).
+A user must generate a wallet address in order to use QWC blockchain from available QWC wallets(software). There are multiple different types of wallets you can choose to use for Qwertycoin, paper wallet, CLI wallet, GUI wallet, Web wallet and Smartphone Wallet(under development).
 
 We recommend making a paper wallet so that you can start receiving funds, and later import them into a GUI or CLI wallet.
 ## Paper Wallet
