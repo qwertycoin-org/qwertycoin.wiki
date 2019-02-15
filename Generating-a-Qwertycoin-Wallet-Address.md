@@ -1,4 +1,4 @@
-# Making a Qwertycoin Wallet
+# Generating a Qwertycoin Wallet Address
 
 There are multiple different types of wallets you can choose to use for Qwertycoin, paper wallets, CLI wallets, GUI wallets, smartphone wallet and Web Wallets (under development).
 
