@@ -32,7 +32,7 @@ To start XMR-Stak without utilizing either of your GPU's, type ```xmr-stak.exe -
 
 ## Downloading and Installing for Mac
 ### Dependencies
-Assuming you already have [Homebrew installed](https://brew.sh/), the installation of dependencies is pretty straightforward and will generate the ```xmr-stak``` binary in the ```bin/``` directory.
+Assuming you already have [Homebrew](https://brew.sh/) installed, the installation of dependencies is pretty straightforward and will generate the ```xmr-stak``` binary in the ```bin/``` directory.
 #### For CPU-only
 ```
 brew install hwloc libmicrohttpd gcc openssl cmake
