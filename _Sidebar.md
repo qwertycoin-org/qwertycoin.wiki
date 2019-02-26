@@ -22,6 +22,7 @@
 * [C01. | Start Masternode](https://github.com/qwertycoin-org/qwertycoin/wiki/C01.-Daemon-%7C-How-to-run-a-Qwertycoin-Masternode)
 * [C02. | JSON RPC API](https://github.com/qwertycoin-org/qwertycoin/wiki/C02.-Daemon-%7C-JSON-RPC-API)
 * [C03. | Fix Sync Issues](https://github.com/qwertycoin-org/qwertycoin/wiki/C03.-%7C-Fix-Sync-Issues)
+* [C04. | Load Checkpoints](https://github.com/qwertycoin-org/qwertycoin/wiki/C04.-%7C-Load-Checkpoints)]
 
 ## [D. Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/D00.-Mining)
 * [D01. | XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D01.-Mining-%7C-XMR-Stak-Guide)
