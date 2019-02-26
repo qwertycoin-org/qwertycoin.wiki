@@ -19,7 +19,7 @@
 * [B11. | How to sign and verify messages](https://github.com/qwertycoin-org/qwertycoin/wiki/B11.-Wallet-%7C-How-to-sign-and-verify-messages)
 
 ## [C. Daemon](https://github.com/qwertycoin-org/qwertycoin/wiki/C00.-Daemon)
-* [C01. | How to run a Qwertycoin Masternode](https://github.com/qwertycoin-org/qwertycoin/wiki/C01.-Daemon-%7C-How-to-run-a-Qwertycoin-Masternode)
+* [C01. | Start Masternode](https://github.com/qwertycoin-org/qwertycoin/wiki/C01.-Daemon-%7C-How-to-run-a-Qwertycoin-Masternode)
 * [C02. | JSON RPC API](https://github.com/qwertycoin-org/qwertycoin/wiki/C02.-Daemon-%7C-JSON-RPC-API)
 
 ## [D. Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/D00.-Mining)
