@@ -1,6 +1,6 @@
 [Home](https://github.com/qwertycoin-org/qwertycoin/wiki)
 
-**[A00. About Qwertycoin](https://github.com/qwertycoin-org/qwertycoin/wiki/A00.-About-Qwertycoin)**
+# [A00. About Qwertycoin](https://github.com/qwertycoin-org/qwertycoin/wiki/A00.-About-Qwertycoin)
 * [A01. Contributing](https://github.com/qwertycoin-org/qwertycoin/wiki/A01.-Contributing)
 * [A02. Getting Started](https://github.com/qwertycoin-org/qwertycoin/wiki/A02.-Getting-Started)
 
