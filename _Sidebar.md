@@ -21,13 +21,14 @@
 ## [C. Daemon](https://github.com/qwertycoin-org/qwertycoin/wiki/C00.-Daemon)
 * [C01. | Start Masternode](https://github.com/qwertycoin-org/qwertycoin/wiki/C01.-Daemon-%7C-How-to-run-a-Qwertycoin-Masternode)
 * [C02. | JSON RPC API](https://github.com/qwertycoin-org/qwertycoin/wiki/C02.-Daemon-%7C-JSON-RPC-API)
+* [C03. | Fix Sync Issues](https://github.com/qwertycoin-org/qwertycoin/wiki/C03.-%7C-Fix-Sync-Issues)
 
 ## [D. Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/D00.-Mining)
 * [D01. | XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D01.-Mining-%7C-XMR-Stak-Guide)
-* [D06. | Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide)
 * [D02. | XMR Stak Linux Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D02.-Mining-%7C-XMR-Stak-Linux-Guide)
 * [D03. | XMRIG Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D03.-Mining-%7C-XMRIG-Guide)
 * [D04. | Mining with SBC](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC)
 * [D05. | Cloud Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining)
+* [D06. | Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide)
 
 ## [E. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
