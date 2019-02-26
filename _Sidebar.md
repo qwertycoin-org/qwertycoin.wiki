@@ -29,6 +29,6 @@
 * [D04. Mining with SBC](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC)
 * [D05 Cloud Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining)
 
-# [DDD. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
+## [DDD. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
 
 [XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide)
