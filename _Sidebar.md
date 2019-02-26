@@ -24,11 +24,10 @@
 
 ## [D00. Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/D00.-Mining)
 * [D01. Mining | XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D01.-Mining-%7C-XMR-Stak-Guide)
+* [XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide)
 * [D02. Mining | XMR Stak Linux Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D02.-Mining-%7C-XMR-Stak-Linux-Guide)
 * [D03. Mining | XMRIG Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D03.-Mining-%7C-XMRIG-Guide)
 * [D04. Mining with SBC](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC)
 * [D05 Cloud Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining)
 
 ## [DDD. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
-
-[XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide)
