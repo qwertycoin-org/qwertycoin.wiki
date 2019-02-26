@@ -22,13 +22,13 @@
 * [C01. Daemon | How to run a Qwertycoin Masternode](https://github.com/qwertycoin-org/qwertycoin/wiki/C01.-Daemon-%7C-How-to-run-a-Qwertycoin-Masternode)
 * [C02. Daemon | JSON RPC API](https://github.com/qwertycoin-org/qwertycoin/wiki/C02.-Daemon-%7C-JSON-RPC-API)
 
-# [D00. Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/D00.-Mining)
+## [D00. Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/D00.-Mining)
 * [D01. Mining | XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D01.-Mining-%7C-XMR-Stak-Guide)
 * [D02. Mining | XMR Stak Linux Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D02.-Mining-%7C-XMR-Stak-Linux-Guide)
 * [D03. Mining | XMRIG Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D03.-Mining-%7C-XMRIG-Guide)
 * [D04. Mining with SBC](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC)
 * [D05 Cloud Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining)
 
-# [DDD. Frequently Asked Questions Obsolete](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
+# [DDD. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
 
 [XMR Stak Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide)
