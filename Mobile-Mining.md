@@ -1,7 +1,8 @@
 # How to mine Qwertycoin with your mobile phone
 **Warning!** Cell phones are not made to mine cryptocurrencies. It may also cause the phone to overheat and result in premature silicon degradation, shortening the lifespan of your phone!
 
-## Mining with iOS devices
+## Mining with ARM64 iOS devices
+### Mobile Miner
 You will need an [Apple Developer-enabled Apple ID](http://developer.apple.com/) to get started.
 #### Installing
 1. Sign in [here](http://developer.apple.com/) with your Apple ID to get a free developer account
