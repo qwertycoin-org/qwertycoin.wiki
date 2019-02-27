@@ -26,4 +26,5 @@
 * [D03. | XMRIG Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D03.-Mining-%7C-XMRIG-Guide)
 * [D04. | Mining with SBC](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC)
 * [D05. | Cloud Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining)
+* [D06. | Mobile Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining)
 ## [E. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
