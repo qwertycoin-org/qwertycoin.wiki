@@ -1,5 +1,3 @@
-# About Qwertycoin
-
 Qwertycoinis a fast, easy and private cryptocurrency which allows you to send money to friends and businesses.
 
 One of Qwertycoin's main goals is to make things as simple and as accessible as possible for everyday people, creating a cryptocurrency which is inviting, fun and friendly.
