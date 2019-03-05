@@ -29,7 +29,7 @@ Please follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR
 ## 3. Cloud Mining
 
 Please follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining) to mine with the cloud.
-### 4. SBC/Raspberry PI Mining
+## 4. SBC/Raspberry PI Mining
 
 Please follow [this](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC) guide to mine with a SBC/Rasperry Pi.
 ## 5. Mobile Mining
