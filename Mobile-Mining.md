@@ -46,6 +46,8 @@ You can run the miner in the background by going to settings and selecting the '
 7. Make sure Cryptonight support is checked.
 8. Press the play button on the top right to start mining
 
+![tony-monero](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/tony-monero-mine.png)
+
 ### Mining with AA Miner
 #### Downloading
 * Download the [AA Miner](https://play.google.com/store/apps/details?id=com.aaminer.miner.guide) app from the Google Play Store.
@@ -58,3 +60,5 @@ You can run the miner in the background by going to settings and selecting the '
 4. Enter your Qwertycoin wallet address
 5. Enter the password of the pool. For most, it will be ```x```
 6. Click on the Start Mining button to start mining.
+
+![aa-miner](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/aa-miner.png)
