@@ -4,7 +4,7 @@ The main purpose of a paper wallet is to quickly create a wallet to start receiv
 ## Generate wallet
 * Go [here](https://explorer.qwertycoin.org/#paperwallet) to go to the paper wallet generator. You will see something like this:
 
-![paperwallet](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/wallets/paperwallet.png)
+![paperwallet](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/wallets/paperwallet/paperwallet.png)
 
 * To generate the wallet, click the 'Generate' button at the top of the page. A new wallet will be generated for you.
 
