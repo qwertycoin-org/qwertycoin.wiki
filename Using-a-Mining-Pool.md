@@ -16,6 +16,8 @@ There are several official and alternative Qwertycoin mining pools to choose fro
 
 For this guide we will be using [pool.qwertycoin.org](http://pool.qwertycoin.org/).
 
+![qwcpool-main](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/usingpool/qwcpool-main.png)
+
 ## Download Mining Software
 Two of the best software programs to mine Qwertycoin with are [XMR-Stak](https://www.xmrstak.com/) and [XMRig](https://xmrig.com/).
 
@@ -24,6 +26,9 @@ Guides on setting up the mining software can be found here:
 * [XMRig](https://github.com/qwertycoin-org/qwertycoin/wiki/D03.-Mining-%7C-XMRIG-Guide)
 
 ## Connecting to the Mining Pool
+
+![qwcpool-gettingstarted](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/usingpool/qwcpool-gettingstarted.png)
+
 When connecting your mining software to your mining pool of your choice, you need to input the mining pool address and choose a port to mine to.[Pool.qwertycoin.org](http://pool.qwertycoin.org/)'s mining address is:
 
 ```
@@ -61,3 +66,5 @@ You can view your miner stats by clicking the 'Miner Statistics' button on the l
 Enter your Qwertycoin wallet address and click 'Lookup'. It can take a few minutes for your miners to register with the pool.
 
 From the 'Miner Statistics' page you will be able to see your miners hash rates as well as pending and paid balances.
+
+![qwcpool-stats](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/usingpool/qwcpool-stats.png)
