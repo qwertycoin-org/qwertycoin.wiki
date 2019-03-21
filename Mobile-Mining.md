@@ -15,18 +15,33 @@ You will need an [Apple Developer-enabled Apple ID](http://developer.apple.com/)
 8. Go to Settings → General → Profiles & Device Management and select your profile under Developer App. Tap the Trust button to enable MobileMiner to run on your device.
 
 #### Configuration
-1. Click the Edit Configuration tab in the settings menu
-2. Input the pool URL, wallet address, password and select number of threads. Click the save button on the top right to save your configuration.
+1. Click on the 'Settings' logo on the top right of the screen
+
+<img src="https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/mobile-start.png" width="350">
+
+2. Click the Edit Configuration tab in the settings menu
+
+<img src="https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/mobile-settings.png" width="350">
+
+3. Input the pool URL, wallet address, password and select number of threads. Click the save button on the top right to save your configuration.
+
+<img src="https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/mobile-edit.png" width="350">
 
 #### Running Mobile Miner
 1. Change active mining configuration to the one you just created
 2. Press the 'Start Mining' button on the main page to begin mining with your current configuration
 
-Once the miner is started you can see your current hashrate.
+* Once the miner is started you can see your current hashrate, accepted shares and pool difficulty.
 
-To see the miner's log, press the 'Log' button and the bottom right of the screen. From there you can see the hashrate per thread and the accepted shares. 
+<img src="https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/mobile-mining.png" width="350">
 
-You can run the miner in the background by going to settings and selecting the 'Keep Alive in Background' switch.
+* To see the miner's log, press the 'Log' button and the bottom right of the screen. From there you can see the hashrate per thread and the accepted shares. 
+
+<img src="https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/mobile-log.png" width="350">
+
+* You can run the miner in the background by going to settings and selecting the 'Keep Alive in Background' switch.
+
+<img src="https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/mobile-settings.png" width="350">
 
 ## Mining with Android devices
 ### Mining with Tony Monero
