@@ -30,4 +30,6 @@
 * [D06. | Mobile Mining](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining)
 * [D07. | Using a Mining Pool](https://github.com/qwertycoin-org/qwertycoin/wiki/Using-a-Mining-Pool)
 * [D08. | Creating a Mining Pool](https://github.com/qwertycoin-org/qwertycoin/wiki/Creating-a-mining-pool)
-## [E. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
+## [E. Extras]()
+* [E01. Install Cmake 3.10](https://github.com/qwertycoin-org/qwertycoin/wiki/E01.-Install-Cmake-3.10)
+## [F. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
