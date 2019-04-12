@@ -1,4 +1,11 @@
 # How to trade Qwertycoin on the Bisq Exchange
+## What is Bisq
+Bisq is a decentralized peer-to-peer application based cryptocurrency exchange. The exchange allows you to buy and sell cryptocurrencies in exchange for fiat currency such as the Dollar and Euro.
+
+The exchange stores your funds securely, all personal data is stored locally, and it doesn't require identity verification to use.   
+
+It is available on Windows, Mac and several different Linux distributions.
+
 ## Download
 * Download the app from the website [here]().
 
