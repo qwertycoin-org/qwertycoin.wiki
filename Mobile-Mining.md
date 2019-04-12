@@ -1,6 +1,15 @@
 # How to mine Qwertycoin with your mobile phone
 **Warning!** Cell phones are not made to mine cryptocurrencies. It may also cause the phone to overheat and result in premature silicon degradation, shortening the lifespan of your phone!
 
+## Miner options by operating systems:
+### iOS
+* [Mobile Miner](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining#mobile-miner)
+
+### Android
+* [Tony Monero](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining#mining-with-tony-monero)
+* [AA Miner](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining#mining-with-aa-miner)
+* [Termux]()
+
 ## Mining with ARM64 iOS devices
 ### Mobile Miner
 You will need an [Apple Developer-enabled Apple ID](http://developer.apple.com/) to get started.
@@ -77,3 +86,72 @@ You will need an [Apple Developer-enabled Apple ID](http://developer.apple.com/)
 6. Click on the Start Mining button to start mining.
 
 ![aa-miner](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/mining/mobileminer/aa-miner.png)
+
+### Mining with Termux
+Termux is an Android terminal emulator and Linux environment app. A minimal base system is installed initially and additional packages can be installed using the APT package manager.
+
+#### Download
+* You can download [Termux](https://termux.com/) from the [Play Store](https://play.google.com/store/apps/details?id=com.termux) or from [F-droid](https://f-droid.org/repository/browse/?fdid=com.termux).
+
+#### Configuration
+Upon downloading and installing, open the app run the following commands:
+
+```
+apt update
+```
+```
+apt install wget cmake libuv-dev clang nano
+```
+```
+wget "https://github.com/xmrig/xmrig/archive/v2.14.1.tar.gz" or wget "https://is.gd/QOZi6d"
+```
+```
+tar xzvf v2.14.1.tar.gz
+```
+```
+cd xmrig-2.14.1
+```
+```
+mkdir build && cd build
+```
+```
+cmake .. -DWITH_HTTPD=OFF -DWITH_TLS=OFF
+```
+```
+make
+```
+```
+cp ../src/config.json config.json
+```
+```
+nano config.json
+``` 
+* Then adjust your config settings to match you wallet and pool etc. Find and change the following lines:
+
+```
+algo: "cryptonight"
+url: "[pool address]"
+user: "[wallet address]"
+```
+* Be sure to keep the quotes "" around your pool address and wallet address.
+
+```
+./xmrig-notls
+```
+
+Instead of copy pasting each command individually you can copy paste what is below into Termux after you open it. It'll open the config file where you can make the edits as advised above and once you close nano ```ctrl+x``` to exit then
+```y``` to confirm what to save then ```enter``` to use the same file. XMRig will then start once it's finished.
+
+```
+apt update && apt upgrade -y  && \
+apt install wget cmake libuv-dev clang nano -y && \
+wget "https://github.com/xmrig/xmrig/archive/v2.14.1.tar.gz" && \
+tar xzvf v2.14.1.tar.gz && \
+cd xmrig-2.14.1 && \
+mkdir build && cd build && \
+cmake .. -DWITH_HTTPD=OFF -DWITH_TLS=OFF && \
+make && \
+cp ../src/config.json config.json && \
+nano config.json && \
+./xmrig-notls
+```
