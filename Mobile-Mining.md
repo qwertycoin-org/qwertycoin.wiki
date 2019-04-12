@@ -8,7 +8,7 @@
 ### Android
 * [Tony Monero](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining#mining-with-tony-monero)
 * [AA Miner](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining#mining-with-aa-miner)
-* [Termux]()
+* [Termux](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining#mining-with-termux)
 
 ## Mining with ARM64 iOS devices
 ### Mobile Miner
