@@ -18,7 +18,8 @@ Qwertycoin coin is currently available for trading on 4 exchanges with several d
 * QWC - BTC
 
 ## Exchange Trading Guides:
-* [Crex24]()
-* [Bitexlive]()
-* [BiteBTC]()
-* [Bisq]()
+Guides on how to trade Qwertycoin on different exchanges can be seen below. 
+* [Crex24](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-Qwertycoin)
+* [Bitexlive](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-Qwertycoin)
+* [BiteBTC](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-Qwertycoin)
+* [Bisq](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bisq)
