@@ -11,7 +11,7 @@
 * [B06. | Using CLI Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B06.-Wallet-%7C-Using-CLI-Wallet)
 * [B07. | Using RPC Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B07.-Wallet-%7C-Using-RPC-Wallet)
 * [B08. | Using GUI Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B08.-Wallet-%7C-Using-GUI-Wallet)
-* [B09. | Using Zero Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/Using-Zero-Wallet)
+* [B09. | Using Zero Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B09.-Wallet-%7C-Using-Zero-Wallet)
 * [B10. | Using Web Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B08.-Wallet-%7C-Using-Web-Wallet)
 * [B11. | Using Mobile Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B09.-Wallet-%7C-Using-Mobile-Wallet)
 * [B12. | RPC Wallet API](https://github.com/qwertycoin-org/qwertycoin/wiki/B10.-Wallet-%7C-RPC-Wallet-API)
