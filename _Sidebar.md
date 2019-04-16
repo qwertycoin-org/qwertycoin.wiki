@@ -13,7 +13,7 @@
 * [B08. | Using GUI Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B08.-Wallet-%7C-Using-GUI-Wallet)
 * [B09. | Using Zero Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B09.-Wallet-%7C-Using-Zero-Wallet)
 * [B10. | Using Web Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B10.-Wallet-%7C-Using-Web-Wallet)
-* [B11. | Using Mobile Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B09.-Wallet-%7C-Using-Mobile-Wallet)
+* [B11. | Using Mobile Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B11.-Wallet-%7C-Using-Mobile-Wallet)
 * [B12. | RPC Wallet API](https://github.com/qwertycoin-org/qwertycoin/wiki/B10.-Wallet-%7C-RPC-Wallet-API)
 * [B13. | Sign and verify messages](https://github.com/qwertycoin-org/qwertycoin/wiki/B11.-Wallet-%7C-How-to-sign-and-verify-messages)
 ## [C. Daemon](https://github.com/qwertycoin-org/qwertycoin/wiki/C.-Daemon)
