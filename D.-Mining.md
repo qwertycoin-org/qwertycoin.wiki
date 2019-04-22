@@ -31,7 +31,7 @@ Please follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR
 Please follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining) to mine with the cloud.
 ## 4. SBC/Raspberry PI Mining
 
-Please follow [this](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC) guide to mine with a SBC/Rasperry Pi.
+Please follow [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC) to mine with a SBC/Rasperry Pi.
 ## 5. Mobile Mining
 
 **Please note**: Using your mobile to mine Qwertycoin is not effective and should only be done for the lulz. It may also cause the phone to overheat and result in premature silicon degradation, shortening the lifespan of your phone.
