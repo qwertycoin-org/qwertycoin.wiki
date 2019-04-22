@@ -24,7 +24,7 @@ Choosing which exchange to trade on can be a difficult task. Luckily there are o
 The first thing when choosing an exchange is to make sure the exchange is reputable. When you use an exchange you are trusting them with your funds. One of the best ways to see is an exchange is reputable is to do a quick Google search and see what users have to say.
 
 #### How secure is the exchange
-Security is just as important as the reputability of an exchange. Look for exchanges with strict security measures such as proper verification and two factor authentication (2FA).
+Security is just as important as the reputability of an exchange. Look for exchanges with strict security measures such as proper verification and two factor authentication (2FA). Also do a quick Google search to see if an exchange has been hacked.
 
 #### What are the payment options
 Different exchanges generally accept different payment options. Some only accept cryptocurrency deposits while others accept credit cards and wire transfers. If you plan on exchanging crypto for fiat, make sure and choose an exchange that offers that option.  
@@ -37,6 +37,8 @@ Look for an exchange with higher liquidity, which means there are lots of buyers
 
 #### What are the trading pairs
 Choosing a trading pair is more of a preference. Bitcoin and Ethereum are usually the most used pairs. Choose an exchange that aligns with your intentions. If you plan on only trading crypto to fiat then choose an exchange that offers that. You can see the trading pairs available for Qwertycoin at the beginning of this article.   
+
+**IMPORTANT NOTE - The [BiteBTC](https://bitebtc.com/) exchange has reports of users having issues withdrawing their funds. So take that into consideration when choosing an exchange.**  
 
 ## Exchange Trading Guides:
 Guides on how to trade Qwertycoin on the available exchanges can be seen below:
