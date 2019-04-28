@@ -38,4 +38,5 @@
 
 ## [F. Extras]()
 * [F01. | Install Cmake 3.10](https://github.com/qwertycoin-org/qwertycoin/wiki/E01.-Install-Cmake-3.10)
+* [F02. | Fix macOS Qt Install](https://github.com/qwertycoin-org/qwertycoin/wiki/F02.-%7C-Fix-macOS-Qt-Install)
 ## [G. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
