@@ -43,6 +43,6 @@ sudo cp -rf api.html config.ts lib/ service-worker-raw.js api.js d/ manifest.jso
 ```
 
 ## Edit configuration
-You will have to edit the file ```src/config.ts``` in order to change the API endpoint. Once that is complete you should now see the web wallet at your address like so:
+You will have to edit the file ```src/config.ts``` in order to change the API endpoint (point it to your daemon). Once that is complete you should now see the web wallet at your address like so:
 
 ![web wallet](https://github.com/blockinator/qwertycoin-wiki-images/blob/master/wallets/webwallet/webwallet-hosting.png)
