@@ -41,5 +41,5 @@
 * [F02. | Fix macOS Qt Install](https://github.com/qwertycoin-org/qwertycoin/wiki/F02.-%7C-Fix-macOS-Qt-Install)
 * [F03. | Hosting Block Explorer](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Block-Explorer)
 * [F04. | Hosting Faucet]()
-* [F05. | Hosting Web Wallet]()
+* [F05. | Hosting Web Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Web-Wallet)
 ## [G. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
