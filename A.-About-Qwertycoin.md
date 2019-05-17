@@ -22,7 +22,7 @@ Some of the main features of Qwertycoin include:
 
 * [How to Contribute](https://github.com/qwertycoin-org/qwertycoin/wiki/Contributing#contributing-to-qwertycoin)
 
-* Our Timeline
+* [Our Timeline](https://www.qwertycoin.org/roadmap/)
 
 
 We recommend you take some time off and read them, to get acquainted with Qwertycoin!
