@@ -18,7 +18,7 @@ Some of the main features of Qwertycoin include:
 
 * Our Background and History
 
-* Our Community
+* [Our Community](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Community)
 
 * [How to Contribute](https://github.com/qwertycoin-org/qwertycoin/wiki/Contributing#contributing-to-qwertycoin)
 
