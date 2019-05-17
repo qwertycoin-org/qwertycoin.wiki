@@ -43,4 +43,5 @@
 * [G01. | Hosting Block Explorer](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Block-Explorer)
 * [G02. | Hosting Faucet]()
 * [G03. | Hosting Web Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Web-Wallet)
-## [H. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/DDD.-Frequently-Asked-Questions---Obsolete)
+## [H. FAQ]()
+* [H01. | XMR-Stak Mining FAQs](https://github.com/qwertycoin-org/qwertycoin/wiki/Mining-with-XMR-Stak-FAQs)
