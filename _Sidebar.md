@@ -34,7 +34,7 @@
 ## [E. Trading](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-Qwertycoin)
 * [E01. | How to trade QWC on Crex24](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-CREX24)
 * [E02. | How to trade QWC on Bisq](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bisq)
-* [E03. | How to trade QWC on Bitexlive]()
+* [E03. | How to trade QWC on Bitexlive](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bitexlive)
 * [E04. | How to trade QWC on BiteBTC]()
 ## [F. Fixes]()
 * [F01. | Install Cmake 3.10](https://github.com/qwertycoin-org/qwertycoin/wiki/E01.-Install-Cmake-3.10)
