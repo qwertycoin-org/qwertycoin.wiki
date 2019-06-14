@@ -4,18 +4,15 @@ Qwertycoin is currently available for trading on 4 exchanges with several differ
 #### [Crex24](https://crex24.com/exchange/QWC-BTC)
 * QWC - BTC
 
-#### [BISQ](https://bisq.network/)
-* QWC - BTC
-
 #### [Bitexlive](https://bitexlive.com/)
 * QWC - BTC
 * QWC - LTC
 * QWC - DOGE
 
-#### [BiteBTC](https://bitebtc.com/)
-* QWC - ETH
-* QWC - DASH
-* QWC - BCHABC
+#### [BISQ](https://bisq.network/)
+* QWC - BTC
+
+**BiteBTC is no longer suggested due to their shady business practices!** Please use one of the options listed above.
 
 ## Choosing an exchange
 Choosing which exchange to trade on can be a difficult task. Luckily there are only four to choose from at the moment for Qwertycoin. When choosing an exchange you need to look at these things:
@@ -44,6 +41,6 @@ Choosing a trading pair is more of a preference. Bitcoin and Ethereum are usuall
 Guides on how to trade Qwertycoin on the available exchanges can be seen below:
 
 * [Crex24](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-CREX24)
+* [Bitexlive](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bitexlive)
 * [Bisq](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bisq)
-* [Bitexlive](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-Qwertycoin)
-* [BiteBTC](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-Qwertycoin)
+
