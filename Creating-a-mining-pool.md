@@ -233,8 +233,10 @@ cd && cd pool
 node init.js
 ```
 
-* Your pool should now be visible at your servers IP address
+* Your pool should now be visible at your server's IP address
 
-* You can visit your Admin page by appending ```admin.html``` to your server IP address in your browsers search bar
+* You can visit your admin page by appending ```admin.html``` to your server IP address in your browsers search bar like so: 
 
-* Enter your API password you set earlier in ```config.json```
+```http://server-ip-address/admin.html```
+
+* Your admin password is your API password you set earlier in ```config.json```
