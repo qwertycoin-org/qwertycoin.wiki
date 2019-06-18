@@ -2,7 +2,7 @@
 Below you will find guides on how to fork Qwertycoin, and some of it's assets, in order to create your own cryptocurrency.
 
 ## Forking Qwertycoin
-* [Simple Forking]()
+* [Simple Forking](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-fork-Qwertycoin)
 * [Advanced Parameters]()
 
 ## Forking Qwertycoin assets
