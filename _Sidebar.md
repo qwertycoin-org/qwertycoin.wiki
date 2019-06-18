@@ -45,7 +45,7 @@
 * [G03. | Hosting Web Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Web-Wallet)
 * [G04. | How to use the QWC Faucet](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-use-the-Qwertycoin-Faucet)
 ## [H. Forking Guide](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Forking-Guide)
-* [H01. | How to fork Qwertycoin]()
+* [H01. | How to fork Qwertycoin](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-fork-Qwertycoin)
 * [H02. | Advanced Forking]()
 * [H03. | How to fork QWC GUI Wallet]()
 * [H04. | How to fork QWC Zero Wallet]()
