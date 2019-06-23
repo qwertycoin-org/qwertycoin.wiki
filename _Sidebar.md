@@ -49,6 +49,6 @@
 * [H02. | Advanced Forking]()
 * [H03. | How to fork QWC GUI Wallet]()
 * [H04. | How to fork QWC Zero Wallet]()
-* [H05. | How to create your own mining pool]()
+* [H05. | How to create your own mining pool](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-create-your-own-mining-pool)
 ## [I. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/FAQ)
 * [I01. | XMR-Stak Mining FAQs](https://github.com/qwertycoin-org/qwertycoin/wiki/Mining-with-XMR-Stak-FAQs)
