@@ -9,9 +9,6 @@ Qwertycoin is currently available for trading on 4 exchanges with several differ
 * QWC - LTC
 * QWC - DOGE
 
-#### [BISQ](https://bisq.network/)
-* QWC - BTC
-
 **BiteBTC is no longer suggested due to their shady business practices!** Please use one of the options listed above.
 
 ## Choosing an exchange
