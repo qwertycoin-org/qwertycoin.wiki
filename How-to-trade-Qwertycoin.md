@@ -9,6 +9,9 @@ Qwertycoin is currently available for trading on 4 exchanges with several differ
 * QWC - LTC
 * QWC - DOGE
 
+#### [Bituan](https://exchange.bituan.cc/trade/professional/QWC-USDT)
+* QWC - USDT
+
 **BiteBTC is no longer suggested due to their shady business practices!** Please use one of the options listed above.
 
 ## Choosing an exchange
@@ -40,4 +43,4 @@ Guides on how to trade Qwertycoin on the available exchanges can be seen below:
 * [Crex24](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-CREX24)
 * [Bitexlive](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bitexlive)
 * [Bisq](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bisq)
-
+* [Bituan]()
