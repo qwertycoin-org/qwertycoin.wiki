@@ -52,3 +52,4 @@
 * [H05. | How to create your own mining pool](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-create-your-own-mining-pool)
 ## [I. FAQ](https://github.com/qwertycoin-org/qwertycoin/wiki/FAQ)
 * [I01. | XMR-Stak Mining FAQs](https://github.com/qwertycoin-org/qwertycoin/wiki/Mining-with-XMR-Stak-FAQs)
+* [I02. | Telegram group rules](https://github.com/qwertycoin-org/qwertycoin/wiki/I02.-%7C-Telegram-group-rules)
