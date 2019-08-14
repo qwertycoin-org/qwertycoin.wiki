@@ -4,10 +4,10 @@ We have an awesome community and would love for you to join in! You can find us 
 
 ## Telegram
 * [Community](https://t.me/qwertycoin)
-* [Announcements](https://t.me/qwertycoin_ann)
-* [Support](https://t.me/qwc_support)
 * [Market Talk](http://t.me/qwertycoin_market)
 * [Bounty](http://t.me/qwcbty)
+* [Announcements](https://t.me/qwertycoin_ann)
+* [Support](https://t.me/qwc_support)
 
 * We also have lot's of [international](https://www.qwertycoin.org/community/) Telegram groups to choose from as well!
 
@@ -34,6 +34,10 @@ Don't have Telegram or Discord? Don't worry, we have many more options for you t
 * [WeChat](https://www.qwertycoin.org/wp-content/uploads/2019/04/qwcwechatqr.png)
 
 * [QQ](https://www.qwertycoin.org/wp-content/uploads/2019/04/qwcimqq.jpg)
+
+* [Weibo](https://open.kakao.com/o/g71LO2jb)
+
+* [KakaoTalk](https://open.kakao.com/o/g71LO2jb)
 
 ## Our website
 Last but not least, you can learn all about Qwertycoin from our website at [qwertycoin.org](https://www.qwertycoin.org/).
