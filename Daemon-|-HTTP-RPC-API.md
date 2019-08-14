@@ -29,7 +29,7 @@ https://pool.qwertycoin.org:8197/getheight
 "block_minor_version":0,
 "contact":"dev@qwertycoin.org",
 "difficulty":91532104667,
-"fee_address":"QWC1RALGaP5U8BLJskYR2YVSjr3DQEEuS5xghbtX2mm134YVXgS4RJHZGkeBvXf4BRFLWkv4zHGJ267S9pjwvVt63xwkdYPCwF",
+"fee_address":"QWC1RALGaP5U8BLJskYR2YVSjr3DQEEuS5xghbtX2mm134YVXgS4RJHZGkeBvXf4BRFLWkv4zHGJ267S9pjwvVt63xwkdYPCwF,
 "grey_peerlist_size":2430,
 "height":388735,
 "incoming_connections_count":10,
