@@ -1,10 +1,11 @@
+# Daemon JSON RPC API
 To start Daemon JSON RPC API server you should specify a port on which server binds (additionally to standard daemon's arguments). You can choose any free port. To do that execute the following command from the command line:
 ```
- Qwertycoind --rpc-bind-port=8197 
+./Qwertycoind --rpc-bind-port=8197
 ```
-If you want Daemon to be accessed from other computer not only yours you should also use a --rpc-bind-ip 0.0.0.0 command. To do that execute the following command from the command line:
+If you want Daemon to be accessed from other computer not only yours you should also use a `--rpc-bind-ip 0.0.0.0` command. To do that execute the following command from the command line:
 ```
- Qwertycoind --rpc-bind-ip=0.0.0.0 --rpc-bind-port=8197 
+./Qwertycoind --rpc-bind-ip=0.0.0.0 --rpc-bind-port=8197
 ```
 Having done that you're ready to operate with the daemon through the following API URLs (e.g., your IP address is 126.0.1.100):
 ```
@@ -13,9 +14,7 @@ Having done that you're ready to operate with the daemon through the following A
 ```
 ## Available commands ##
 
-##### getblockcount #####
-
-Returns current chain height. 
+### `getblockcount` - returns current chain height
 
 URL:
 ```
@@ -27,12 +26,12 @@ Input arguments:
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
+   "type": "object",
+
    "properties" : {
       "jsonrpc" : {
          "type" : "string"
-      }, 
+      },
       "method" : {
          "type" : "string"
       }
@@ -40,13 +39,13 @@ Input arguments:
    "required" : ["jsonrpc", "method"]
  }
 ```
-Return value schema: 
+Return value schema:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "type": "object",
- 
+
    "properties" : {
       "result" : {
          "type" : "object",
@@ -66,9 +65,7 @@ Return value schema:
    "required": ["result"]
  }
 ```
-##### getblockhash #####
-
-Returns block hash by its height
+### `getblockhash` - Returns block hash by its height
 
 URL:
 ```
@@ -80,12 +77,12 @@ Input arguments:
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
+   "type": "object",
+
    "properties" : {
       "jsonrpc" : {
          "type" : "string"
-      }, 
+      },
       "method" : {
          "type" : "string"
       },
@@ -96,13 +93,13 @@ Input arguments:
    "required" : ["jsonrpc", "method", "height"]
  }
 ```
-Return value schema: 
+Return value schema:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "type": "object",
- 
+
    "properties" : {
       "result" : {
          "type" : "string",
@@ -114,9 +111,7 @@ Return value schema:
 ```
 
 
-##### getblocktemplate #####
-
-Returns blocktemplate with an empty “hole” for nonce.
+### `getblocktemplate` - Returns blocktemplate with an empty “hole” for nonce
 
 URL:
 ```
@@ -128,12 +123,12 @@ Input arguments:
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
+   "type": "object",
+
    "properties" : {
       "jsonrpc" : {
          "type" : "string"
-      }, 
+      },
       "method" : {
          "type" : "string"
       },
@@ -144,16 +139,16 @@ Input arguments:
          "type" : "string"
       }
    },
-   "required" : ["jsonrpc", "method", "reserve_size", "wallet_address"] 
+   "required" : ["jsonrpc", "method", "reserve_size", "wallet_address"]
  }
 ```
-Return value schema 
+Return value schema
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
-   "type": "object", 
- 
+   "type": "object",
+
    "properties" : {
       "result" : {
          "difficulty" : {
@@ -177,26 +172,25 @@ Return value schema
    "required": ["result"]
  }
 ```
-##### submitblock #####
 
-Submits mined block. 
+### `submitblock` - Submits mined block
 
 URL:
 ```
  /json_rpc
 ```
-Input arguments: 
+Input arguments:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
+   "type": "object",
+
    "properties" : {
       "jsonrpc" : {
          "type" : "string"
-      }, 
+      },
       "method" : {
          "type" : "string"
       },
@@ -205,15 +199,15 @@ Input arguments:
       }
    },
    "required" : ["jsonrpc", "method", "block"]
- } 
+ }
 ```
-Return value schema: 
+Return value schema:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "type": "object",
- 
+
    "properties" : {
       "result" : {
          "status" : {
@@ -226,26 +220,24 @@ Return value schema:
    "required": ["result"]
  }
 ```
-##### getlastblockheader #####
-
-Returns last block header.
+### `getlastblockheader` - Returns last block header
 
 URL:
 ```
  /json_rpc
 ```
-Input arguments: 
+Input arguments:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
+   "type": "object",
+
    "properties" : {
       "jsonrpc" : {
          "type" : "string"
-      }, 
+      },
       "method" : {
          "type" : "string"
       }
@@ -253,13 +245,13 @@ Input arguments:
    "required" : ["jsonrpc", "method"]
  }
 ```
-Return value schema: 
+Return value schema:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
-   "type": "object", 
-    
+   "type": "object",
+
    "properties" : {
       "result" : {
          "type" : "object",
@@ -313,10 +305,10 @@ Return value schema:
                               }
                },
                "required": [
-                              "major_version", 
-                              "minor_version", 
-                              "timestamp", 
-                              "prev_hash", 
+                              "major_version",
+                              "minor_version",
+                              "timestamp",
+                              "prev_hash",
                                  "nonce",
                                  "orphan_status",
                               "height",
@@ -336,26 +328,24 @@ Return value schema:
    "required": ["result"]
  }
 ```
-##### getblockheaderbyhash #####
-
-Returns last block header by given hash.
+### `getblockheaderbyhash` - Returns last block header by given hash.
 
 URL:
 ```
  /json_rpc
 ```
-Input arguments: 
+Input arguments:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
+   "type": "object",
+
    "properties" : {
       "jsonrpc" : {
          "type" : "string"
-      }, 
+      },
       "method" : {
          "type" : "string"
       },
@@ -370,43 +360,7 @@ Return value schema:
 
 See getlastblockheader above
 
-##### getblockheaderbyheight #####
-
-Returns block header by given block height.
-
-URL:
-```
- /json_rpc
-```
-Input arguments: 
-```
- {
-   "$schema": "http://json-schema.org/draft-04/schema#",
-   "title": "QWC JSON RPC API",
-   "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
-   "properties" : {
-      "jsonrpc" : {
-         "type" : "string"
-      }, 
-      "method" : {
-         "type" : "string"
-      },
-      "height" : {
-         "type" : "integer"
-      }
-   },
-   "required" : ["jsonrpc", "method", "height"]
- }
-``` 
-Return value schema: 
-
-See getlastblockheader above
-
-##### getcurrencyId #####
-
-Returns unique currency identifier.
+### `getblockheaderbyheight` - Returns block header by given block height.
 
 URL:
 ```
@@ -418,26 +372,58 @@ Input arguments:
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "description": "Schema for transfer method in Qwertycoin wallet",
-   "type": "object", 
-   
+   "type": "object",
+
    "properties" : {
       "jsonrpc" : {
          "type" : "string"
-      }, 
+      },
+      "method" : {
+         "type" : "string"
+      },
+      "height" : {
+         "type" : "integer"
+      }
+   },
+   "required" : ["jsonrpc", "method", "height"]
+ }
+```
+Return value schema:
+
+See getlastblockheader above
+
+### `getcurrencyId` - Returns unique currency identifier
+
+URL:
+```
+ /json_rpc
+```
+Input arguments:
+```
+ {
+   "$schema": "http://json-schema.org/draft-04/schema#",
+   "title": "QWC JSON RPC API",
+   "description": "Schema for transfer method in Qwertycoin wallet",
+   "type": "object",
+
+   "properties" : {
+      "jsonrpc" : {
+         "type" : "string"
+      },
       "method" : {
          "type" : "string"
       }
    },
    "required" : ["jsonrpc", "method"]
  }
-``` 
-Return value schema: 
+```
+Return value schema:
 ```
  {
    "$schema": "http://json-schema.org/draft-04/schema#",
    "title": "QWC JSON RPC API",
    "type": "object",
- 
+
    "properties" : {
       "currency_id_blob" : {
          "type" : "string"
@@ -445,9 +431,9 @@ Return value schema:
    }
  }
 ```
-#### Examples ####
+## Examples 
 
-##### getblockcount #####
+### `getblockcount`
 
 Input:
 ```
@@ -458,7 +444,7 @@ Input:
    "params": {}
 }
 ```
-Output: 
+Output:
 ```
  {
    "id": "test",
@@ -469,7 +455,7 @@ Output:
    }
  }
 ```
-##### getblockhash #####
+### `getblockhash`
 
 Input:
 ```
@@ -490,7 +476,7 @@ Output:
    "result": "a7428..."
  }
 ```
-##### getblocktemplate #####
+### `getblocktemplate`
 
 Input:
 ```
@@ -518,9 +504,9 @@ Output:
    }
  }
 ```
-##### submitblock #####
+### `submitblock`
 
-Input: 
+Input:
 ```
  {
    "jsonrpc": "2.0",
@@ -539,7 +525,7 @@ Output:
    }
  }
 ```
-##### getlastblockheader #####
+### `getlastblockheader`
 
 Input:
 ```
@@ -572,7 +558,7 @@ Output:
    }
  }
 ```
-##### getblockheaderbyhash #####
+### `getblockheaderbyhash`
 
 Input:
 ```
@@ -608,7 +594,7 @@ Output:
    }
  }
 ```
-##### getblockheaderbyheight #####
+### `getblockheaderbyheight`
 
 Input:
 ```
@@ -644,7 +630,7 @@ Output:
    }
  }
 ```
-##### getcurrencyId #####
+### `getcurrencyId`
 
 Input:
 ```
