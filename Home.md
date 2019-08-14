@@ -2,7 +2,7 @@
 
 # Welcome to the Qwertycoin Wiki
 
-This wiki is the main source of documentation for newcomers to the Qwertycoin project. If this is your first time hearing about Qwertycoin, we recommend starting with the Qwertycoin website.
+This wiki is the main source of documentation for newcomers to the Qwertycoin project. If this is your first time hearing about Qwertycoin, we recommend starting with the [Qwertycoin website](https://www.qwertycoin.org/).
 
 What is Qwertycoin?
 
