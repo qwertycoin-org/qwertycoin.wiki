@@ -24,29 +24,53 @@ https://pool.qwertycoin.org:8197/getheight
 * Expected output
 
 {"already_generated_coins":"96407158135.65998447",
+
 "alt_blocks_count":53,
+
 "block_major_version":5,
+
 "block_minor_version":0,
+
 "contact":"dev@qwertycoin.org",
+
 "difficulty":91532104667,
+
 "fee_address":"QWC1RALGaP5U8BLJskYR2YVSjr3DQEEuS5xghbtX2mm134YVXgS4RJHZGkeBvXf4BRFLWkv4zHGJ267S9pjwvVt63xwkdYPCwF,
+
 "grey_peerlist_size":2430,
+
 "height":388735,
+
 "incoming_connections_count":10,
+
 "last_block_difficulty":98871693571,
+
 "last_block_reward":16796197998698,
+
 "last_block_timestamp":1565818316,
+
 "last_known_block_index":388734,
+
 "min_tx_fee":100000000,
+
 "outgoing_connections_count":7,
+
 "readable_tx_fee":"1.00000000",
+
 "rpc_connections_count":17,
+
 "start_time":1564440874,
+
 "status":"OK",
+
 "top_block_hash":"009e355219f2c4647650a7d1f4f8ae81af947964859f983fbeb38e148323ab9d",
+
 "tx_count":1058803,
+
 "tx_pool_size":42,
+
 "version":"5.2.1.3090 (25ffb5a)",
+
 "white_peerlist_size":998}
 
 ### `getheight` - returns the height of the daemon and the network
