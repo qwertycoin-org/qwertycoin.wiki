@@ -4,6 +4,7 @@
 * [A02. | Getting Started](https://github.com/qwertycoin-org/qwertycoin/wiki/A02.-Getting-Started)
 * [A03. | Qwertycoin Community](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Community)
 * [A04. | Qwertycoin Voting](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Voting)
+* [A05. | Qwertycoin API](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Public-API)
 ## [B. Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B.-Wallet)
 * [B01. | Generating a Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B01.-Wallet-%7C-Generating-a-Qwertycoin-Wallet-Address)
 * [B02. | Making a Paper Wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B02.-Wallet-%7C-Making-a-Paper-Wallet)
