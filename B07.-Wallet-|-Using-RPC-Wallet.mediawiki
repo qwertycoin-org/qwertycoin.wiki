@@ -192,6 +192,6 @@ If you want to delete RPC wallet you have to unregister windows service first (i
 
 Qwertycoin RPC Wallet API allows you to create addresses for your users, accept and send transactions and much more. 
 
-Detailed description for every Qwertycoin RPC Wallet API method can be found here: [[RPC Wallet API]]
+Detailed description for every Qwertycoin RPC Wallet API method can be found here: [https://github.com/qwertycoin-org/qwertycoin/wiki/B12.-Wallet-%7C-RPC-Wallet-API RPC Wallet API]
 
-Greetings to Karbo Developer (We will edit this soon, but first we had needed a fast solution to support an Exchange during the implementation). This is the major reason for this copy n paste. Im sorry for that. I appreciate your work.
+Greetings to Karbo Developer (We will edit this soon, but first we had needed a fast solution to support an Exchange during the implementation). This is the major reason for this copy n paste. I'm sorry for that. I appreciate your work.
