@@ -32,7 +32,7 @@ set_target_properties(QwertycoinTools_SimpleWallet PROPERTIES OUTPUT_NAME "simpl
 ```
 
 ## Change ASCII Art
-### ```src/config/Ascii.h``` 
+### ```lib/Global/Constants.h``` 
 This ASCII art will display on the binary programs. You can use [this generator](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20) to create your ASCII art. Depending on the ASCII art you choose to use, you may need to provide a different version for Windows.
 
 ```
