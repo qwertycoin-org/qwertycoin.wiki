@@ -208,7 +208,7 @@ const char *const SEED_NODES[] = {
 ```
 
 ## Remove checkpoints
-### ```lib/global/CryptoNoteCheckpoints.h```
+### ```lib/global/Checkpoints.h```
 Remove checkpoints.
 
 ```
@@ -216,7 +216,7 @@ const std::initializer_list<CheckpointData> CHECKPOINTS = {};
 ```
 
 ## Change CLI wallet config
-### ```src/config/WalletConfig.h``` 
+### ```lib/Global/Constants.h``` 
 Change to your personal preference.
 
 ```
@@ -270,7 +270,7 @@ const std::string contactLink = "http://chat.qwertycoin.org";
 ```
 
 ## Set address length
-### ```src/config/WalletConfig.h```
+### ```lib/Global/Constants.h```
 Your address length should be 95 + the number of letters in your address prefix.
 
 ```
