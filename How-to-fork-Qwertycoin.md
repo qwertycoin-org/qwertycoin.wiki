@@ -60,7 +60,7 @@ const std::string nonWindowsAsciiArt =
 ```
 
 ## Change block time
-### ```src/config/CryptoNoteConfig.h``` 
+### ```lib/global/CryptoNoteConfig.h``` 
 Block time is measured in seconds. Qwertycoin has 2 minute blocks.
 
 ```
@@ -68,7 +68,7 @@ const uint64_t DIFFICULTY_TARGET                              = 120; // seconds
 ```
 
 ## Change wallet address prefix
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Qwertycoin has an address prefix of QWC. Every wallet that is generated will begin with the same prefix. You can use the generator on [this page](https://cryptonotestarter.org/tools.html) to generate your prefix in hexadecimal.
 
 ```
@@ -76,7 +76,7 @@ const uint64_t CRYPTONOTE_PUBLIC_ADDRESS_BASE58_PREFIX        = 0x14820c;
 ```
 
 ## Change mined coins unlocked timeframe
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Mined coins should wait about 20 minutes before being awarded to the miners. You can adjust this to suit your coin's parameters.
 
 ```
@@ -84,7 +84,7 @@ const size_t   CRYPTONOTE_MINED_MONEY_UNLOCK_WINDOW           = 60;
 ```
 
 ## Change money supply
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 The coin supply is measured in Atomic Units. The amount of decimal places that you have determines how many coins this number truly represents.
 * ```(uint64_t)(-1)``` = 18446744073709551616 coins
 * You can define number explicitly like so: ```UINT64_C(18446744073709551616)```
@@ -94,7 +94,7 @@ const uint64_t MONEY_SUPPLY                                   = (uint64_t)(-1);
 ```
 
 ## Change emission speed
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 The emission speed governs how much of the coin's total available supply is awarded to miners with each block. You can play around with the emission speed using [this tool](https://cryptonotestarter.org/tools.html).
 
 ```
@@ -103,7 +103,7 @@ const unsigned EMISSION_SPEED_FACTOR                          = 19;
 
 
 ## Change decimal points
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Change this number to suit your needs.
 
 ```
@@ -111,7 +111,7 @@ const size_t   CRYPTONOTE_DISPLAY_DECIMAL_POINT               = 8;
 ```
 
 ## Change min and max transaction fees
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Set the fees in Atomic Units for each transaction. Make sure this number isn't too low or you might run into spam transaction attacks.
 
 ```
@@ -120,7 +120,7 @@ const uint64_t MAXIMUM_FEE                                    = UINT64_C(1000000
 ```
 
 ## Change remote node fee
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 This section defines the fees that the remote node will receive from the sender.
 
 ```
@@ -128,7 +128,7 @@ const double   REMOTE_NODE_FEE_FACTOR                         = 0.25; // percent
 ```
 
 ## Set dust limit
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Dust is the word for the smallest pieces of a coin that are too small to be included with in a block. Any amount lower than this will not be spendable. This number is measured in Atomic Units.
 
 ```
@@ -136,7 +136,7 @@ const uint64_t DEFAULT_DUST_THRESHOLD                         = UINT64_C(100000)
 ```
 
 ## Set mixin level
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Mixin determines how private transactions are. A high mixin on a new network can cause transactions to fail so it is suggested to allow zero mixin and to start off with reasonable limits and increase later.
 
 ```
@@ -159,7 +159,7 @@ const uint32_t MIXIN_LIMITS_V3_HEIGHT                         = 1200000;
 ```
 
 ## Change hashing algorithm
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 If you want to be an ASIC mined coin, make this number very high (~300000-350000). If you don't want to be ASIC mined, set this number to 3. You can also change V5 and V6 for your coin.
 
 ```
@@ -167,14 +167,14 @@ const uint32_t UPGRADE_HEIGHT_V4                              = 110520;
 ```
 
 ## Change coin name
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 
 ```
 const char     CRYPTONOTE_NAME[]                             = "Qwertycoin";
 ```
 
 ## Change P2P and RPC ports
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Set these to personal preference.
 
 ```
@@ -183,7 +183,7 @@ const int      RPC_DEFAULT_PORT                              =  8197;
 ```
 
 ## Software Update URL
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Set this according to your preferences.
 
 ```
@@ -191,7 +191,7 @@ const char        LATEST_VERSION_URL[]                       = "https://releases
 ```
 
 ## Change seed nodes
-### ```src/config/CryptoNoteConfig.h```
+### ```lib/global/CryptoNoteConfig.h```
 Seed nodes are full daemons that serve up a copy of the blockchain data for peers just joining the network. Minimum amount is one but several are recommended.
 
 ```
@@ -208,7 +208,7 @@ const char *const SEED_NODES[] = {
 ```
 
 ## Remove checkpoints
-### ```src/config/CryptoNoteCheckpoints.h```
+### ```lib/global/CryptoNoteCheckpoints.h```
 Remove checkpoints.
 
 ```
