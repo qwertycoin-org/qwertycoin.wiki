@@ -39,7 +39,7 @@
 * [E02. | How to trade QWC on Bitexlive](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bitexlive)
 * [E03. | How to trade QWC on Bisq](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bisq)
 ## [F. Fixes]()
-* [F01. | Install Cmake 3.10](https://github.com/qwertycoin-org/qwertycoin/wiki/E01.-Install-Cmake-3.10)
+* [F01. | Install Cmake](https://github.com/qwertycoin-org/qwertycoin/wiki/E01.-Install-Cmake-3.10)
 * [F02. | Fix macOS Qt Install](https://github.com/qwertycoin-org/qwertycoin/wiki/F02.-%7C-Fix-macOS-Qt-Install)
 * [F03. | Fix Sync Issues](https://github.com/qwertycoin-org/qwertycoin/wiki/Fix-Sync-Issues)
 ## [G. Extras]()
