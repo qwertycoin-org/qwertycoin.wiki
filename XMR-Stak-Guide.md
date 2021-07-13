@@ -5,7 +5,7 @@ XMR-Stak is a unified miner, which means the same program will be used to mine w
 View [this guide](https://github.com/qwertycoin-org/qwertycoin/wiki/D02.-Mining-%7C-XMR-Stak-Linux-Guide) to get started with XMR-Stak on Linux.
 
 ## Downloading and Installing for Windows
-1. Download and install [XMR-Stak Unified Miner](https://github.com/fireice-uk/xmr-stak/releases/latest). It will auto-detect your hardware, and tune everything for you.
+1. Download and install [XMR-Stak Unified Miner](https://linkify.me/rRQnqnK). It will auto-detect your hardware, and tune everything for you.
 
 2. Make a folder called Qwertycoin Miner on your desktop and unzip the files you just downloaded for XMR-Stak in there.
 
