@@ -54,6 +54,7 @@
 - [EPoSE RPC Reference](EPoSE-RPC-Reference)
 - [Errors and Compatibility](RPC-Errors-and-Compatibility)
 - [Integration Examples](Integration-Examples)
+- [Complete Route Inventory](RPC-Inventory)
 
 **Mining and ecosystem**
 
