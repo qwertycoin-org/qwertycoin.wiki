@@ -2,65 +2,68 @@
 
 > **Original snapshot:** `eb89175fa4c732f6600032cdfb71039108dedf75`, 56 tracked files (55 content pages plus `_Sidebar.md`).
 
-Every original URL remains represented by either rewritten current content or a short English retirement/compatibility page. GitHub Wiki does not provide arbitrary redirects; a compatibility page links to its replacement explicitly.
+Every original URL has an intentional completed outcome. GitHub Wiki has no arbitrary redirects; compatibility pages link to replacements. The two MediaWiki files were converted to Markdown with the same page stems. No attachments or images existed in the baseline tree.
 
-| Original filename | Subject | Disposition | Destination | Evidence | Status |
-| --- | --- | --- | --- | --- | --- |
-| `A.-About-Qwertycoin.md` | Project history | Rewrite | [About Qwertycoin](About-Qwertycoin) | Core history/current source | Planned |
-| `A01.-Contributing.md` | Contribution | Merge | [Contributing](Contributing) | Repository contribution policy | Planned |
-| `A02.-Getting-Started.md` | First use | Rewrite | [Getting Started](Getting-Started) | Current releases | Planned |
-| `B.-Wallet.md` | Wallet index | Merge | [Wallet Overview](Wallet-Overview) | Current binaries | Planned |
-| `B01.-Wallet-|-Generating-a-Qwertycoin-Wallet-Address.md` | Address creation | Merge | [Wallet Overview](Wallet-Overview), [CLI Wallet](CLI-Wallet) | Wallet CLI/RPC | Planned |
-| `B02.-Wallet-|-Making-a-Paper-Wallet.md` | Online paper wallet | Retire | [Retired Features](Retired-Features-Index), [Backup and Restore](Backup-and-Restore) | No verified current generator | Planned |
-| `B03.-Wallet-|-Wallet-Backup.md` | Backup | Rewrite | [Backup and Restore](Backup-and-Restore) | Current wallet formats | Planned |
-| `B04.-Wallet-|-Wallet-Recovery.md` | Recovery | Rewrite | [Backup and Restore](Backup-and-Restore) | Current CLI/GUI | Planned |
-| `B05.-Wallet-|-Wallet-Update.md` | Update | Rewrite | [Updates](Updates) | v2.0.2 packages | Planned |
-| `B06.-Wallet-|-Using-CLI-Wallet.md` | Legacy simplewallet | Retire/replace | [CLI Wallet](CLI-Wallet) | Current executable/help | Planned |
-| `B07.-Wallet-|-Using-RPC-Wallet.mediawiki` | Legacy walletd | Retire/replace | [Wallet RPC Setup](Wallet-RPC-Setup) | Current route/startup source | Planned |
-| `B08.-Wallet-|-Using-GUI-Wallet.md` | GUI | Rewrite | [Desktop GUI Wallet](Desktop-GUI-Wallet) | GUI v2.0.2 | Planned |
-| `B09.-Wallet-|-Using-Zero-Wallet.md` | Zero wallet | Retire | [Retired Features](Retired-Features-Index) | No supported current release | Planned |
-| `B10.-Wallet-|-Using-Web-Wallet.md` | Web Wallet | Rewrite | [Web Wallet](Web-Wallet) | Web Wallet `master` | Planned |
-| `B11.-Wallet-|-Using-Mobile-Wallet.md` | Mobile wallet | Retire | [Retired Features](Retired-Features-Index) | No verified current release | Planned |
-| `B12.-Wallet-|-RPC-Wallet-API.mediawiki` | Old wallet API | Retire/replace | [Wallet RPC Reference](Wallet-RPC-Reference) | Current wallet route map | Planned |
-| `B13.-Wallet-|-How-to-sign-and-verify-messages.md` | Signing | Rewrite | [Message Signing](Message-Signing) | Current CLI/RPC | Planned |
-| `C.-Daemon.md` | Empty daemon index | Rewrite | [Run a Full Node](Run-a-Full-Node) | Current daemon | Planned |
-| `C01.-Daemon-|-How-to-run-a-Qwertycoin-Masternode.md` | Legacy masternode | Retire/replace | [EPoSE Service Node Quickstart](EPoSE-Service-Node-Quickstart) | EPoSE v2 implementation | Planned |
-| `Cloud-Mining.md` | CryptoNight cloud mining | Retire | [Retired Features](Retired-Features-Index) | RandomX current algorithm | Planned |
-| `Creating-a-mining-pool.md` | Old pool stack | Retire/replace | [Pool Operator Integration](Pool-Operator-Integration) | Current pool/runtime evidence | Planned |
-| `D.-Mining.md` | Mining index | Rewrite | [RandomX Mining](RandomX-Mining) | Current PoW | Planned |
-| `D01.-Mining-|-XMR-Stak-Guide.md` | XMR-Stak | Retire | [RandomX Mining](RandomX-Mining) | Unsupported algorithm/software path | Planned |
-| `D02.-Mining-|-XMR-Stak-Linux-Guide.md` | XMR-Stak Linux | Retire | [RandomX Mining](RandomX-Mining) | Unsupported path | Planned |
-| `D03.-Mining-|-XMRIG-Guide.md` | Old XMRig settings | Rewrite | [Pool Mining](Pool-Mining) | Current RandomX settings | Planned |
-| `D04.-Mining-with-SBC.md` | SBC CryptoNight | Retire | [RandomX Mining](RandomX-Mining) | No validated current recipe | Planned |
-| `Daemon-|-HTTP-RPC-API.md` | Daemon path RPC | Rewrite | [Daemon HTTP and Binary RPC](Daemon-HTTP-and-Binary-RPC) | Current route map | Planned |
-| `Daemon-|-JSON-RPC-API.md` | Daemon JSON-RPC | Rewrite | [Daemon JSON-RPC](Daemon-JSON-RPC) | Current route map | Planned |
-| `E01.-Install-Cmake.md` | Obsolete CMake install | Retire/replace | [Build Overview](Build-Overview) | Current toolchain/workflows | Planned |
-| `F02.-|-Fix-macOS-Qt-Install.md` | Old Qt workaround | Retire/replace | [Build macOS](Build-macOS) | Current GUI build | Planned |
-| `FAQ.md` | FAQ | Rewrite | [FAQ](FAQ) | Current implementation | Planned |
-| `Fix-Sync-Issues.md` | Sync troubleshooting | Rewrite | [Synchronization Troubleshooting](Synchronization-Troubleshooting) | Current daemon | Planned |
-| `Google-Breakpad-Integration.md` | Contributor crash tooling | Retain historical | [Retired Features](Retired-Features-Index) | Not an operator workflow | Planned |
-| `Home.md` | Entry | Rewrite | [Home](Home) | New task-oriented IA | Planned |
-| `Hosting-Block-Explorer.md` | Historical explorer hosting | Retire/replace | [Current Explorer and Web Wallet Hosting](Current-Explorer-and-Web-Wallet-Hosting) | Current explorer repository | Planned |
-| `Hosting-Faucet.md` | Legacy faucet | Retire | [Retired Features](Retired-Features-Index) | No supported current recipe | Planned |
-| `Hosting-Web-Wallet.md` | Historical web wallet hosting | Retire/replace | [Current Explorer and Web Wallet Hosting](Current-Explorer-and-Web-Wallet-Hosting) | Current Web Wallet repository | Planned |
-| `How-to-create-your-own-mining-pool.md` | Duplicate pool guide | Merge/retire | [Pool Operator Integration](Pool-Operator-Integration) | Current pool stack | Planned |
-| `How-to-fork-Qwertycoin.md` | Obsolete fork recipe | Retire | [Retired Features](Retired-Features-Index) | Current Monero-derived source differs | Planned |
-| `How-to-trade-QWC-on-Bisq.md` | Historical exchange | Retire | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current compatibility unverified | Planned |
-| `How-to-trade-QWC-on-Bitexlive.md` | Historical exchange | Retire | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current compatibility unverified | Planned |
-| `How-to-trade-QWC-on-CREX24.md` | Historical exchange | Retire | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current compatibility unverified | Planned |
-| `How-to-trade-Qwertycoin.md` | Exchange index | Rewrite | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current website/listing evidence | Planned |
-| `How-to-use-the-Qwertycoin-Faucet.md` | CREX24 faucet | Retire | [Retired Features](Retired-Features-Index) | Historical service | Planned |
-| `I02.-|-Telegram-group-rules.md` | Chat rules | Retain historical | [Qwertycoin Community](Qwertycoin-Community) | Community policy, not technical contract | Planned |
-| `Load-Checkpoints-from-CSV.md` | Old checkpoint import | Retire/replace | [Upgrade and Recovery](Upgrade-and-Recovery) | Current daemon help/source | Planned |
-| `Mining-with-XMR-Stak-FAQs.md` | XMR-Stak FAQ | Retire | [RandomX Mining](RandomX-Mining) | Unsupported path | Planned |
-| `Mobile-Mining.md` | CryptoNight mobile mining | Retire | [Retired Features](Retired-Features-Index) | Unsupported path | Planned |
-| `Qwertycoin-Community.md` | Community | Rewrite | [Qwertycoin Community](Qwertycoin-Community) | Current project links | Planned |
-| `Qwertycoin-Forking-Guide.md` | Duplicate fork guide | Retire | [Retired Features](Retired-Features-Index) | Obsolete source layout | Planned |
-| `Qwertycoin-Public-API.md` | Old public endpoints | Rewrite | [API Overview](API-Overview) | Current routes; public endpoints are not contracts | Planned |
-| `Qwertycoin-Voting.md` | Historical voting | Retain historical | [Retired Features](Retired-Features-Index) | No current protocol role | Planned |
-| `Using-a-Mining-Pool.md` | Pool mining | Rewrite | [Pool Mining](Pool-Mining) | Current RandomX pool behavior | Planned |
-| `XMR-Stak-Guide.md` | Duplicate XMR-Stak | Retire | [RandomX Mining](RandomX-Mining) | Unsupported path | Planned |
-| `_Sidebar.md` | Navigation | Rewrite | `_Sidebar.md` | New IA | Planned |
-| `_Wallet-Questions-test.md` | Empty orphan page | Retire | [Retired Features](Retired-Features-Index) | Empty at baseline | Planned |
+| Original filename | Original URL | Subject | Disposition | Destination | Evidence | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `A.-About-Qwertycoin.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/A.-About-Qwertycoin) | Project history | Rewrite | [About Qwertycoin](About-Qwertycoin) | Current Core history/source | Complete |
+| `A01.-Contributing.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/A01.-Contributing) | Contribution | Merge | [Contributing](Contributing) | Current repository policy | Complete |
+| `A02.-Getting-Started.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/A02.-Getting-Started) | First use | Rewrite | [Getting Started](Getting-Started) | Current releases | Complete |
+| `B.-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B.-Wallet) | Wallet index | Merge | [Wallet Overview](Wallet-Overview) | Current binaries | Complete |
+| `B01.-Wallet-|-Generating-a-Qwertycoin-Wallet-Address.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B01.-Wallet-%7C-Generating-a-Qwertycoin-Wallet-Address) | Address creation | Merge | [Wallet Overview](Wallet-Overview), [CLI Wallet](CLI-Wallet) | Current wallet CLI/RPC | Complete |
+| `B02.-Wallet-|-Making-a-Paper-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B02.-Wallet-%7C-Making-a-Paper-Wallet) | Online paper wallet | Retire | [Retired Features Index](Retired-Features-Index), [Backup and Restore](Backup-and-Restore) | No verified current generator | Complete |
+| `B03.-Wallet-|-Wallet-Backup.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B03.-Wallet-%7C-Wallet-Backup) | Backup | Rewrite | [Backup and Restore](Backup-and-Restore) | Current wallet formats | Complete |
+| `B04.-Wallet-|-Wallet-Recovery.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B04.-Wallet-%7C-Wallet-Recovery) | Recovery | Rewrite | [Backup and Restore](Backup-and-Restore) | Current CLI/GUI | Complete |
+| `B05.-Wallet-|-Wallet-Update.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B05.-Wallet-%7C-Wallet-Update) | Update | Rewrite | [Updates](Updates) | Core/GUI v2.0.2 | Complete |
+| `B06.-Wallet-|-Using-CLI-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B06.-Wallet-%7C-Using-CLI-Wallet) | Legacy simplewallet | Retire/replace | [CLI Wallet](CLI-Wallet) | Current executable/help | Complete |
+| `B07.-Wallet-|-Using-RPC-Wallet.mediawiki` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B07.-Wallet-%7C-Using-RPC-Wallet) | Legacy walletd | Retire/replace | [Wallet RPC Setup](Wallet-RPC-Setup) | Current route/startup source | Complete |
+| `B08.-Wallet-|-Using-GUI-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B08.-Wallet-%7C-Using-GUI-Wallet) | GUI | Rewrite | [Desktop GUI Wallet](Desktop-GUI-Wallet) | GUI v2.0.2 | Complete |
+| `B09.-Wallet-|-Using-Zero-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B09.-Wallet-%7C-Using-Zero-Wallet) | Zero wallet | Retire | [Retired Features Index](Retired-Features-Index) | No supported current release | Complete |
+| `B10.-Wallet-|-Using-Web-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B10.-Wallet-%7C-Using-Web-Wallet) | Web Wallet | Rewrite | [Web Wallet](Web-Wallet) | Current Web Wallet source | Complete |
+| `B11.-Wallet-|-Using-Mobile-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B11.-Wallet-%7C-Using-Mobile-Wallet) | Mobile wallet | Retire | [Retired Features Index](Retired-Features-Index) | No verified current release | Complete |
+| `B12.-Wallet-|-RPC-Wallet-API.mediawiki` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B12.-Wallet-%7C-RPC-Wallet-API) | Old wallet API | Retire/replace | [Wallet RPC Reference](Wallet-RPC-Reference) | Current wallet route map | Complete |
+| `B13.-Wallet-|-How-to-sign-and-verify-messages.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/B13.-Wallet-%7C-How-to-sign-and-verify-messages) | Signing | Rewrite | [Message Signing](Message-Signing) | Current CLI/RPC | Complete |
+| `C.-Daemon.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/C.-Daemon) | Daemon index | Rewrite | [Run a Full Node](Run-a-Full-Node) | Current daemon | Complete |
+| `C01.-Daemon-|-How-to-run-a-Qwertycoin-Masternode.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/C01.-Daemon-%7C-How-to-run-a-Qwertycoin-Masternode) | Legacy masternode | Retire/replace | [EPoSE Service Node Quickstart](EPoSE-Service-Node-Quickstart) | EPoSe v2 implementation | Complete |
+| `Cloud-Mining.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Cloud-Mining) | CryptoNight cloud mining | Retire | [Retired Features Index](Retired-Features-Index) | RandomX current algorithm | Complete |
+| `Creating-a-mining-pool.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Creating-a-mining-pool) | Old pool stack | Retire/replace | [Pool Operator Integration](Pool-Operator-Integration) | Current pool source | Complete |
+| `D.-Mining.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/D.-Mining) | Mining index | Rewrite | [RandomX Mining](RandomX-Mining) | Current PoW | Complete |
+| `D01.-Mining-|-XMR-Stak-Guide.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/D01.-Mining-%7C-XMR-Stak-Guide) | XMR-Stak | Retire | [RandomX Mining](RandomX-Mining) | Unsupported algorithm/software | Complete |
+| `D02.-Mining-|-XMR-Stak-Linux-Guide.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/D02.-Mining-%7C-XMR-Stak-Linux-Guide) | XMR-Stak Linux | Retire | [RandomX Mining](RandomX-Mining) | Unsupported path | Complete |
+| `D03.-Mining-|-XMRIG-Guide.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/D03.-Mining-%7C-XMRIG-Guide) | Old XMRig settings | Rewrite | [Pool Mining](Pool-Mining) | Current RandomX/pool profile | Complete |
+| `D04.-Mining-with-SBC.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/D04.-Mining-with-SBC) | SBC CryptoNight | Retire | [RandomX Mining](RandomX-Mining) | No validated current recipe | Complete |
+| `Daemon-|-HTTP-RPC-API.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Daemon-%7C-HTTP-RPC-API) | Daemon path RPC | Rewrite | [Daemon HTTP and Binary RPC](Daemon-HTTP-and-Binary-RPC) | Current route map | Complete |
+| `Daemon-|-JSON-RPC-API.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Daemon-%7C-JSON-RPC-API) | Daemon JSON-RPC | Rewrite | [Daemon JSON RPC](Daemon-JSON-RPC) | Current route map | Complete |
+| `E01.-Install-Cmake.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/E01.-Install-Cmake) | Obsolete CMake install | Retire/replace | [Build Overview](Build-Overview) | Current release workflows | Complete |
+| `F02.-|-Fix-macOS-Qt-Install.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/F02.-%7C-Fix-macOS-Qt-Install) | Old Qt workaround | Retire/replace | [Build macOS](Build-macOS), [GUI Build](GUI-Build) | Current GUI build | Complete |
+| `FAQ.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/FAQ) | FAQ | Rewrite | [FAQ](FAQ) | Current implementation | Complete |
+| `Fix-Sync-Issues.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Fix-Sync-Issues) | Sync troubleshooting | Rewrite | [Synchronization Troubleshooting](Synchronization-Troubleshooting) | Current daemon | Complete |
+| `Google-Breakpad-Integration.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Google-Breakpad-Integration) | Contributor crash tooling | Retain historical | [Retired Features Index](Retired-Features-Index) | Not current operator workflow | Complete |
+| `Home.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Home) | Entry | Rewrite | [Home](Home) | Task-oriented IA | Complete |
+| `Hosting-Block-Explorer.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Block-Explorer) | Historical explorer hosting | Retire/replace | [Current Explorer and Web Wallet Hosting](Current-Explorer-and-Web-Wallet-Hosting) | Current explorer repository | Complete |
+| `Hosting-Faucet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Faucet) | Legacy faucet | Retire | [Retired Features Index](Retired-Features-Index) | No supported current recipe | Complete |
+| `Hosting-Web-Wallet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Hosting-Web-Wallet) | Historical web wallet hosting | Retire/replace | [Current Explorer and Web Wallet Hosting](Current-Explorer-and-Web-Wallet-Hosting) | Current Web Wallet repository | Complete |
+| `How-to-create-your-own-mining-pool.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-create-your-own-mining-pool) | Duplicate pool guide | Merge/retire | [Pool Operator Integration](Pool-Operator-Integration) | Current pool stack | Complete |
+| `How-to-fork-Qwertycoin.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-fork-Qwertycoin) | Obsolete fork recipe | Retire | [Retired Features Index](Retired-Features-Index) | Current source differs | Complete |
+| `How-to-trade-QWC-on-Bisq.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bisq) | Historical exchange | Retire | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current compatibility unverified | Complete |
+| `How-to-trade-QWC-on-Bitexlive.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-Bitexlive) | Historical exchange | Retire | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current compatibility unverified | Complete |
+| `How-to-trade-QWC-on-CREX24.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-QWC-on-CREX24) | Historical exchange | Retire | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current compatibility unverified | Complete |
+| `How-to-trade-Qwertycoin.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-trade-Qwertycoin) | Exchange index | Rewrite | [Exchanges and Network Compatibility](Exchanges-and-Network-Compatibility) | Current listing evidence | Complete |
+| `How-to-use-the-Qwertycoin-Faucet.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/How-to-use-the-Qwertycoin-Faucet) | Historical faucet | Retire | [Retired Features Index](Retired-Features-Index) | Historical service | Complete |
+| `I02.-|-Telegram-group-rules.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/I02.-%7C-Telegram-group-rules) | Chat rules | Retain historical | [Qwertycoin Community](Qwertycoin-Community) | Community policy is not technical contract | Complete |
+| `Load-Checkpoints-from-CSV.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Load-Checkpoints-from-CSV) | Old checkpoint import | Retire/replace | [Upgrade and Recovery](Upgrade-and-Recovery) | Current recovery model | Complete |
+| `Mining-with-XMR-Stak-FAQs.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Mining-with-XMR-Stak-FAQs) | XMR-Stak FAQ | Retire | [RandomX Mining](RandomX-Mining) | Unsupported path | Complete |
+| `Mobile-Mining.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Mobile-Mining) | CryptoNight mobile mining | Retire | [Retired Features Index](Retired-Features-Index) | Unsupported path | Complete |
+| `Qwertycoin-Community.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Community) | Community | Rewrite | [Qwertycoin Community](Qwertycoin-Community) | Current project links | Complete |
+| `Qwertycoin-Forking-Guide.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Forking-Guide) | Duplicate fork guide | Retire | [Retired Features Index](Retired-Features-Index) | Obsolete source layout | Complete |
+| `Qwertycoin-Public-API.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Public-API) | Old public endpoints | Rewrite | [API Overview](API-Overview) | Current route map | Complete |
+| `Qwertycoin-Voting.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Qwertycoin-Voting) | Historical voting | Retain historical | [Retired Features Index](Retired-Features-Index) | No current protocol role | Complete |
+| `Using-a-Mining-Pool.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/Using-a-Mining-Pool) | Pool mining | Rewrite | [Pool Mining](Pool-Mining) | Current RandomX pool | Complete |
+| `XMR-Stak-Guide.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/XMR-Stak-Guide) | Duplicate XMR-Stak | Retire | [RandomX Mining](RandomX-Mining) | Unsupported path | Complete |
+| `_Sidebar.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/_Sidebar) | Navigation | Rewrite | [_Sidebar](_Sidebar) | New IA | Complete |
+| `_Wallet-Questions-test.md` | [original](https://github.com/qwertycoin-org/qwertycoin/wiki/_Wallet-Questions-test) | Empty orphan page | Retire | [Retired Features Index](Retired-Features-Index) | Empty at baseline | Complete |
 
-The final publication gate changes every `Planned` row to `Complete` and checks every original slug.
+## Counts
+
+- Before: 56 tracked Markdown/MediaWiki files; 55 content pages plus sidebar.
+- After: recorded by the publication validation report after generated support files and current pages are included.

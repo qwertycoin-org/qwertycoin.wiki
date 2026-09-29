@@ -1,3 +1,7 @@
-A user must generate a wallet address in order to use QWC blockchain from available QWC wallets(software). There are various  types of wallets you can choose including [paper wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B02.-Wallet-%7C-Making-a-Paper-Wallet), [CLI wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B05.-Wallet-%7C-Using-CLI-Wallet), [GUI wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B07.-Wallet-%7C-Using-GUI-Wallet), [Web wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B08.-Wallet-%7C-Using-Web-Wallet) and [Mobile wallet](https://github.com/qwertycoin-org/qwertycoin/wiki/B11.-Wallet-%7C-Using-Mobile-Wallet).
+# Historical page: Wallet index
 
-We recommend making a paper wallet so that you can start receiving funds, and later import them into a CLI, GUI, Web and Mobile wallets.
+> **Compatibility notice:** This page was merged during the 2026 current-Core documentation overhaul. Its former operational commands are intentionally not reproduced because they target an obsolete or unverified Qwertycoin generation.
+
+Use [Wallet Overview](Wallet-Overview).
+
+The original content remains recoverable in [wiki history](https://github.com/qwertycoin-org/qwertycoin.wiki/tree/eb89175fa4c732f6600032cdfb71039108dedf75).
