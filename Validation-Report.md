@@ -1,6 +1,6 @@
 # Validation report
 
-> **Validation baseline:** 2026-09-29 UTC. Final publication SHA is added after the remote push.
+> **Validation baseline:** 2026-09-29 UTC. Validated content was published as `46742a250935fa62496ee97d289cd128df210641`.
 
 ## Matrix
 
@@ -23,7 +23,8 @@
 | Stale content | Final wiki tree | Pass | Legacy operational terms remain only in labeled historical/migration context or current internal CMake target names; active code blocks fail closed in validation |
 | External links | Final wiki tree | Pass before publication | `tools/check_external_links.py`: 443 links; 376 immutable Core permalinks resolved against pinned source trees and 67 network targets returned success/redirect responses |
 | Page evidence headers | Final wiki tree | Pass | Every current task page names pinned evidence, Qwertycoin mainnet where applicable, and 2026-09-29 verification date |
-| Publication | Wiki remote `master` | Pending | Will record pre/post SHAs and visible-page checks |
+| Publication | Wiki remote `master` | Pass | Fast-forward from `eb89175fa4c732f6600032cdfb71039108dedf75` to validated content `46742a250935fa62496ee97d289cd128df210641`; no force push |
+| Visible GitHub rendering | Public wiki, 2026-09-29T20:21:19Z | Pass | Home, sidebar/footer, EPoSE quickstart, Wallet RPC reference, full RPC inventory, migration/validation pages and representative legacy compatibility URLs returned HTTP 200 with expected rendered content |
 
 ## Exact reproducible checks
 
@@ -58,3 +59,12 @@ Core release checksum checks used the downloaded companion `.sha256` files with 
 - A local protocol test is not represented as a live epoch result.
 - Formal EPoSe release-gate metadata inside `v2.0.2` is inconsistent with an approved stable gate; see [Implementation Defects](Implementation-Defects).
 - Public services and exchanges can change after the verification timestamp.
+
+## Publication record
+
+- Publication branch: `master`.
+- Before: `eb89175fa4c732f6600032cdfb71039108dedf75`.
+- Validated content: `46742a250935fa62496ee97d289cd128df210641`.
+- Method: ordinary fast-forward push after a fresh fetch and ancestry check; no force push.
+- Public verification time: `2026-09-29T20:21:19Z`.
+- Public entry point: <https://github.com/qwertycoin-org/qwertycoin/wiki>.
