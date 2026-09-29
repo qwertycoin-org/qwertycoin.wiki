@@ -1,5 +1,7 @@
 # Desktop GUI wallet
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published release:** GUI `v2.0.2` (`c5eced2…`), pinned Core `54308d847…`.
 
 Official packages are listed in [Downloads and Verification](Downloads-and-Verification). GUI `v2.0.2` publishes Linux x86_64, Windows x86_64 installer/portable ZIP, and macOS arm64 DMG/portable archive.

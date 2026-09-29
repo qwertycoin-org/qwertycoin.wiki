@@ -1,6 +1,6 @@
 # Network parameters and emission
 
-> **Verified against:** Core `a71c0eb2…` / `src/cryptonote_config.h`, EPoSE compiled profile; 2026-09-29 UTC.
+> **Verified against:** Core `a71c0eb2…` / `src/cryptonote_config.h`, EPoSE compiled Qwertycoin mainnet profile, 2026-09-29 UTC.
 
 | Parameter | Mainnet value |
 | --- | --- |

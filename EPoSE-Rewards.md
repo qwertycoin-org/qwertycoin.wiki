@@ -1,6 +1,6 @@
 # EPoSE rewards
 
-> **Verified against:** Core `v2.0.2` reward and Coinbase validation.
+> **Verified against:** Core `v2.0.2` reward and Coinbase validation, Qwertycoin mainnet, 2026-09-29.
 
 When a qualified payee exists, 10% of the scheduled subsidy—not transaction fees—is allocated to service:
 
@@ -25,4 +25,3 @@ flowchart LR
 If the closed source set is legitimately empty, mainnet's compiled `miner_fallback` gives the entire subsidy and fees to the miner; no service node is paid. Missing/corrupt consensus state is not an empty set and fails closed.
 
 Service outputs are normal wallet-detectable one-time outputs and obey Coinbase maturity. `get_service_rewards` previews a height using the correct source epoch; `get_epose_block_reward` verifies a canonical historical block. Never infer attribution solely from output position or current-epoch flags.
-

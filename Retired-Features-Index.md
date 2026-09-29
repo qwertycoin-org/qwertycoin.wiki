@@ -1,5 +1,7 @@
 # Retired and historical features
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > These items are retained only as migration context. Their old operational commands are not current Qwertycoin instructions.
 
 | Historical subject | Current disposition |

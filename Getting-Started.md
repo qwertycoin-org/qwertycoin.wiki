@@ -1,5 +1,7 @@
 # Getting started
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published-release track:** Core and GUI `v2.0.2`. Verified 2026-09-29 UTC.
 
 ## 1. Choose a wallet

@@ -1,5 +1,7 @@
 # RandomX mining
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified:** Core `v2.0.2`, official pool profile, XMRig `v6.26.0`, 2026-09-29.
 
 RandomX proof of work produces Qwertycoin blocks and secures chain selection. EPoSE is a separate service-reward mechanism and never substitutes for PoW.

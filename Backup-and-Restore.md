@@ -1,5 +1,7 @@
 # Backup and restore
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 ## Back up separately
 
 | Data | Reconstructable? | Backup guidance |

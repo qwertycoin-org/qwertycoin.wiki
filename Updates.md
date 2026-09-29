@@ -1,5 +1,7 @@
 # Wallet and node updates
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 1. Read release notes and verify network/data-format compatibility.
 2. Download from the official release and verify `SHA256SUMS`.
 3. Stop wallet and daemon cleanly.

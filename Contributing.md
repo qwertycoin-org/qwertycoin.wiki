@@ -1,5 +1,7 @@
 # Contributing
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Primary source:** current Core repository contribution and CI policy at `a71c0eb2`.
 
 Open issues and pull requests in the repository that owns the contract:

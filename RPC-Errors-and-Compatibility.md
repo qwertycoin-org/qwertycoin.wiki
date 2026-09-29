@@ -1,5 +1,7 @@
 # RPC errors and compatibility
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 Three layers can fail independently:
 
 1. HTTP transport/authentication (non-2xx, timeout, malformed body).

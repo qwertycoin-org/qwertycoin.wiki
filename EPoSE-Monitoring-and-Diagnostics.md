@@ -1,5 +1,7 @@
 # EPoSE monitoring and diagnostics
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Release note:** `get_epose_diagnostics` is **not** in `v2.0.2`; it requires development source `a71c0eb2` or later containing that route.
 
 Monitor distinct stages separately:

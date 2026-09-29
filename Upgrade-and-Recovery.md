@@ -1,5 +1,7 @@
 # Upgrade and recovery
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published-release track:** Core `v2.0.2`.
 
 1. Record the running binary version, source/digest, arguments, binds and data paths.

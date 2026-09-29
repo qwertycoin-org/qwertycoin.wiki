@@ -1,5 +1,7 @@
 # Build on Windows
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Validated recipe source:** Core `v2.0.2` release workflow, Windows 2025 x86_64 with MSYS2 MinGW64. Release artifacts are unsigned.
 
 From an MSYS2 **MINGW64** shell:

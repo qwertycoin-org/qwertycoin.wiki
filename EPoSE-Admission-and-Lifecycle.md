@@ -1,5 +1,7 @@
 # EPoSE admission and lifecycle
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified mainnet profile:** EPoSE protocol 2, admission target 18 leading RandomX zero bits.
 
 After synchronization, the producer automatically:

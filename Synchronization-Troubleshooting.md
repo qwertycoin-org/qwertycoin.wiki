@@ -1,6 +1,6 @@
 # Synchronization troubleshooting
 
-> **Verified against:** Core `v2.0.2`, mainnet.
+> **Verified against:** Core `v2.0.2`, Qwertycoin mainnet, 2026-09-29.
 
 Diagnose before changing data:
 

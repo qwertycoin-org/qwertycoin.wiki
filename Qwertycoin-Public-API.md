@@ -4,4 +4,4 @@
 
 Use [API Overview](API-Overview).
 
-The original content remains recoverable in [wiki history](https://github.com/qwertycoin-org/qwertycoin.wiki/tree/eb89175fa4c732f6600032cdfb71039108dedf75).
+The original content remains recoverable from commit `eb89175fa4c732f6600032cdfb71039108dedf75` in the separately cloned wiki Git repository.

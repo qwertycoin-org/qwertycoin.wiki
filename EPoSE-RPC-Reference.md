@@ -1,5 +1,7 @@
 # EPoSE RPC reference
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Release:** all rows except diagnostics are in `v2.0.2`.  
 > **Development:** `get_epose_diagnostics` requires `a71c0eb2` or a later build containing it.
 

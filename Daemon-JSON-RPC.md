@@ -1,5 +1,7 @@
 # Daemon JSON-RPC
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified route map:** development `a71c0eb2`; release differences are marked in the generated inventory.
 
 POST to `/json_rpc`:

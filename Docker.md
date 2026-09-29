@@ -1,5 +1,7 @@
 # Docker
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published-release track:** official image packaging for Core `v2.0.2`, verified 2026-09-29.
 
 The official image is `docker.io/qwertycoin/qwertycoin`. The current build packages a verified Linux release archive rather than compiling Core inside the final image. The documented architecture is `linux/amd64`.

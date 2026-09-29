@@ -1,5 +1,7 @@
 # Integration examples
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > Examples target authenticated `qwertycoin-wallet-rpc v2.0.2` on loopback `18082`. Placeholder addresses/hashes are non-executable.
 
 ## JSON-RPC shape

@@ -1,6 +1,6 @@
 # Configuration and ports
 
-> **Verified against:** Core `v2.0.2` and development source `a71c0eb2`, 2026-09-29.
+> **Verified against:** Core `v2.0.2` and development source `a71c0eb2`, Qwertycoin mainnet, 2026-09-29.
 
 | Listener | Process | Transport | Example bind/port | Exposure | Authentication and role |
 | --- | --- | --- | --- | --- | --- |
@@ -19,4 +19,3 @@ Both restricted EPoSe RPC and wallet RPC commonly use `8198`, but they are diffe
 - Never expose wallet RPC because an EPoSe guide says to open `8198`.
 
 See [Daemon JSON-RPC](Daemon-JSON-RPC) for route-level restricted behavior.
-

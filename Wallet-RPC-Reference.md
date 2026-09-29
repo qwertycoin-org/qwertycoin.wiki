@@ -1,5 +1,7 @@
 # Wallet RPC reference
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Route map:** 96 registrations / 92 unique command structures at Core `a71c0eb2`; identical registration count in `v2.0.2`.
 
 All methods use JSON-RPC 2.0 at `/json_rpc`. Exact request/response fields, optional defaults, integer types and source permalinks are in [RPC Inventory](RPC-Inventory). Amounts are atomic units.

@@ -1,5 +1,7 @@
 # Build on Linux
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Validated recipe source:** Core `v2.0.2` release workflow, Ubuntu 22.04 x86_64, GCC 11.
 
 ```bash

@@ -1,5 +1,7 @@
 # Linux service operation
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified configuration model:** Core `v2.0.2`, systemd on Linux.
 
 Create a dedicated non-login account and persistent directory:

@@ -1,5 +1,7 @@
 # API overview
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published release:** Core/wallet RPC `v2.0.2` (`54308d84`).  
 > **Development:** `a71c0eb2`; only `get_epose_diagnostics` differs in the route map at this baseline.
 

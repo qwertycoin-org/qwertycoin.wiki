@@ -94,7 +94,7 @@ def stub(filename: str, subject: str, disposition: str, destinations: str) -> No
         f"> **Compatibility notice:** This page was {wording} during the 2026 current-Core documentation overhaul. "
         "Its former operational commands are intentionally not reproduced because they target an obsolete or unverified Qwertycoin generation.\n\n"
         f"Use {links(destinations)}.\n\n"
-        f"The original content remains recoverable in [wiki history](https://github.com/qwertycoin-org/qwertycoin.wiki/tree/{BASELINE}).\n"
+        f"The original content remains recoverable from commit `{BASELINE}` in the separately cloned wiki Git repository.\n"
     )
 
 

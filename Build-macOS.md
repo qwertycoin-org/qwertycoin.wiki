@@ -1,5 +1,7 @@
 # Build on macOS
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Validated recipe source:** Core `v2.0.2` release workflow, macOS 15 arm64. The released package is ad-hoc signed, not Developer ID signed or notarized.
 
 ```bash

@@ -1,5 +1,7 @@
 # Build overview
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Source tracks:** release `v2.0.2` (`54308d84`) and development `a71c0eb2`.
 
 Select an explicit tag or 40-character commit and initialize recursive submodules:

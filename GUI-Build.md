@@ -1,5 +1,7 @@
 # Build the desktop GUI
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published GUI:** `v2.0.2` (`c5eced2`), Core submodule `54308d84`.  
 > **Development GUI:** `ecd1844f`, verified 2026-09-29.
 

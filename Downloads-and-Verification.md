@@ -1,5 +1,7 @@
 # Downloads and verification
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified:** Core/GUI `v2.0.2`, 2026-09-29 UTC.
 
 ## Published artifacts

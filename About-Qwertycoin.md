@@ -1,6 +1,6 @@
 # About Qwertycoin
 
-> **Verified against:** Core `a71c0eb2…` and release `v2.0.2`. Mainnet reset profile.
+> **Verified against:** Core `a71c0eb2…` and release `v2.0.2`, Qwertycoin mainnet reset profile, 2026-09-29.
 
 Qwertycoin is a privacy-focused cryptocurrency network. Current Core is based on the Monero 0.18.x codebase and retains CryptoNote transaction privacy and RandomX proof-of-work, with Qwertycoin-specific network parameters and EPoSE service rewards.
 

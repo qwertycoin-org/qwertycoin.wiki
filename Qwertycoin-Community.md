@@ -1,5 +1,7 @@
 # Qwertycoin community
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified:** 2026-09-29.
 
 Use the official [Qwertycoin website](https://qwertycoin.org/) and organization repositories for current links. Community rooms are discussion venues, not authorities for binaries, consensus parameters, exchange compatibility or wallet recovery.

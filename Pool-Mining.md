@@ -1,5 +1,7 @@
 # Pool mining
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Live configuration checked:** 2026-09-29 against `pool.qwertycoin.org` and its source repository.
 
 The official pool uses RandomX `rx/0`, PPLNS and a 5% pool fee. It uses a 60-block maturity depth. Payout policy and live endpoints can change; verify the [pool site](https://pool.qwertycoin.org/) before mining.

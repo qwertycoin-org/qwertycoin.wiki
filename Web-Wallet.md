@@ -1,5 +1,7 @@
 # Web Wallet
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Released behavior verified against:** `wallet.qwertycoin.org` `master` at `05f81c0…`, 2026-09-29 UTC.
 
 Use only <https://wallet.qwertycoin.org/> and verify the origin before entering any secret. The Web Wallet runs wallet logic in the browser and reaches Qwertycoin data through its deployed gateway. Browser storage, local malware, extensions, phishing, and the selected network path remain part of the threat model.

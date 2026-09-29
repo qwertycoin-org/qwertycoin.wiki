@@ -1,5 +1,7 @@
 # Qwertycoin documentation
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 Qwertycoin is a privacy-focused proof-of-work network secured by RandomX. EPoSE is a separate service-reward protocol; it does not replace mining or chain selection.
 
 ## Choose a task

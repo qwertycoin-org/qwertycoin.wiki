@@ -1,5 +1,7 @@
 # EPoSE service node quickstart
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published-release track:** Core `v2.0.2`, Linux x86_64 or Docker `linux/amd64`.  
 > **Network:** current mainnet only.
 

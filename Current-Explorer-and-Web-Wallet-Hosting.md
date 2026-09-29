@@ -1,5 +1,7 @@
 # Current Explorer and Web Wallet hosting
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Repositories verified:** Explorer production source and Web Wallet `05f81c0c`, 2026-09-29.
 
 ## Explorer

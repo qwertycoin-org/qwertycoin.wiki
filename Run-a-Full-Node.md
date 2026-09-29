@@ -1,5 +1,7 @@
 # Run a full node
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published-release track:** Core `v2.0.2` (`54308d84`), mainnet.  
 > **Verified:** 2026-09-29.
 

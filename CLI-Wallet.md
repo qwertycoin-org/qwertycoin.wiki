@@ -1,5 +1,7 @@
 # CLI wallet
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified binary:** `qwertycoin-wallet-cli` from Core `v2.0.2`.
 
 Start against a local daemon:

@@ -1,5 +1,7 @@
 # Legacy network compatibility
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 The current Qwertycoin network is not a continuation of the historical chain.
 
 Do not reuse:

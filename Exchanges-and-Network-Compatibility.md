@@ -1,5 +1,7 @@
 # Exchanges and network compatibility
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified listing evidence:** Neoxa Exchange `QWC/USDT` market page reachable on 2026-09-29. Deposit/withdrawal operation was not tested.
 
 Current market link: [QWC/USDT on Neoxa Exchange](https://neoxa.exchange/trade/QWC_USDT).

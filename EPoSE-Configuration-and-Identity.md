@@ -1,6 +1,6 @@
 # EPoSE configuration and identity
 
-> **Verified against:** Core `v2.0.2` and development `a71c0eb2`.
+> **Verified against:** Core `v2.0.2` and development `a71c0eb2`, Qwertycoin mainnet, 2026-09-29.
 
 | Object | Role | Sensitivity/persistence |
 | --- | --- | --- |
@@ -15,4 +15,3 @@ The keystore is bound to network, genesis and EPoSE parameters. It is not a wall
 On Linux/macOS the file must be regular, non-symlink and mode `0600`. On Windows current builds validate owner/DACL, reject inherited/unrelated access and provide `--epose-v2-repair-keystore-permissions` for a one-start repair of an older file. Back up first, verify unchanged public keys afterward, and remove the flag. Never delete the keystore as a permissions fix.
 
 Endpoint/reward/key changes must use supported lifecycle records and activation rules. The daemon rejects unexpected changes rather than silently redirecting rewards. A backup restores an existing identity; intentionally deleting it creates a new identity that must repeat lifecycle/admission.
-

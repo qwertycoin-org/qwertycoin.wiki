@@ -1,5 +1,7 @@
 # Developer tests and troubleshooting
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Development source:** `a71c0eb2`, verified 2026-09-29.
 
 Configure with `-DBUILD_TESTS=ON`. For EPoSe on Linux:

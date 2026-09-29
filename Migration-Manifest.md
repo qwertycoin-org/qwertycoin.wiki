@@ -66,4 +66,4 @@ Every original URL has an intentional completed outcome. GitHub Wiki has no arbi
 ## Counts
 
 - Before: 56 tracked Markdown/MediaWiki files; 55 content pages plus sidebar.
-- After: recorded by the publication validation report after generated support files and current pages are included.
+- After: 114 Markdown files: 52 compatibility stubs, 60 current/report pages, `_Sidebar.md`, and `_Footer.md`. Reusable inventory/validation support is stored under `tools/` plus `rpc-inventory.json`.

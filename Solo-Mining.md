@@ -1,5 +1,7 @@
 # Solo mining
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Verified command surface:** Core `v2.0.2` daemon/CLI wallet.
 
 Solo mining submits work directly to your synchronized local daemon. Rewards arrive only when you find a valid block, so variance can be very high.

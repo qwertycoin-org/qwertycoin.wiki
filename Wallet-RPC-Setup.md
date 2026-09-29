@@ -1,5 +1,7 @@
 # Wallet RPC setup
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Published-release track:** `qwertycoin-wallet-rpc v2.0.2`, wallet RPC version 1.31.
 
 Wallet RPC holds authority over the opened wallet. Bind it to loopback/private networking, keep authentication enabled, and serialize access to each wallet.

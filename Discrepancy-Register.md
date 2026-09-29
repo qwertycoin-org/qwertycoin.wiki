@@ -1,6 +1,6 @@
 # Discrepancy register
 
-> **Verified against:** wiki `eb89175…`, Core `a71c0eb2…`, Core release `v2.0.2` (`54308d847…`), 2026-09-29 UTC.
+> **Verified against:** wiki `eb89175…`, Core `a71c0eb2…`, Core release `v2.0.2` (`54308d847…`), Qwertycoin mainnet where applicable, 2026-09-29 UTC.
 
 | Conflict | Resolution |
 | --- | --- |
@@ -14,5 +14,6 @@
 | EPoSE examples sometimes say six receipts universally | Six is the full 9-verifier case. Runtime quorum is `ceil(2n/3)` for actual committee size `n`. |
 | `get_epose_diagnostics` appears on `main` but not in `v2.0.2` | Marked development-only with minimum commit `a71c0eb2…`. |
 | Historical “maximum supply” wording conflicts with tail emission | The emission constant is about 184.467 million QWC; continuing tail subsidy means it is not an absolute lifetime cap. |
+| Published `v2.0.2` Linux metadata contains an EPoSe release-gate `no-go` result | Runtime/test evidence is documented, but the wiki does not claim formal gate approval; see [Implementation Defects](Implementation-Defects). |
 
 Implementation defects discovered during validation are recorded in [Validation Report](Validation-Report); documentation does not change runtime behavior to hide them.

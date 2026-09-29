@@ -1,5 +1,7 @@
 # Glossary
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 | Term | Meaning |
 | --- | --- |
 | atomic unit | Smallest QWC amount; `100,000,000` atomic units equal `1 QWC`. |

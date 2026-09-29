@@ -1,5 +1,7 @@
 # EPoSE overview
 
+> **Verified against:** [Pinned source and release revisions](Source-Version-Matrix), Qwertycoin mainnet where applicable, 2026-09-29.
+
 > **Protocol:** HF17 / EPoSE protocol 2, mainnet activation height 0.  
 > **Verified:** Core `v2.0.2` and development `a71c0eb2`, 2026-09-29.
 
